@@ -61,7 +61,7 @@ Eight skills. The first one works out where you are and brings in the others.
 | `benji-grow` | Free videos, creators, ads |
 | `benji-numbers` | Funnel, unit economics, weekly review, kill or scale |
 
-Behind them: 160 guides, decision rules with their thresholds and sources, 27 steps from idea to weekly review, ten calculators, and scripts that look up competitors, start an app from a template and check it before you submit.
+Behind them: 150 guides, decision rules with their thresholds and sources, 27 steps from idea to weekly review, ten calculators, and scripts that look up competitors, start an app from a template and check it before you submit.
 
 **What makes it different from asking an AI:** it has rules that say no. It parks an idea without proof of payment, stops an ad at a number written down before launch, and flags an app that would give Pro away free or shows made-up reviews before you submit it. It also remembers: everything decided is in `benji/PLAN.md` in your app's folder.
 
