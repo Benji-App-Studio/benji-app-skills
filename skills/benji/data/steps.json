@@ -1,0 +1,1177 @@
+{
+ "stages": [
+  {
+   "stage": 1,
+   "title": "Opportunity",
+   "goal": "Find a problem people already pay to solve, and pick the one idea worth building."
+  },
+  {
+   "stage": 2,
+   "title": "Planning",
+   "goal": "Turn the idea into the smallest product that delivers its core value, specified well enough for an AI agent to build."
+  },
+  {
+   "stage": 3,
+   "title": "Building",
+   "goal": "Build the product with an AI coding agent, feature by feature, with a backend, analytics and a test on a real device."
+  },
+  {
+   "stage": 4,
+   "title": "Monetization",
+   "goal": "Price it so the numbers work, put a paywall in, set up the store products and ship it to the App Store."
+  },
+  {
+   "stage": 5,
+   "title": "Ops and growth",
+   "goal": "Read the numbers every week, find the leak, fix it, and grow with ads, content and creators that pay back."
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1-find-problems",
+   "stage": 1,
+   "title": "Find problems people pay to solve",
+   "goal": "Collect at least 20 real problems in markets where apps already make money.",
+   "ask": [
+    "What do you know well: your job, hobbies, communities, or problems you have yourself?",
+    "Which groups of people do you understand better than most?",
+    "Have you paid for an app or a service to fix a problem? Which one, and why?"
+   ],
+   "instructions": [
+    "Find problems with the user, or research them yourself and bring a first list for them to react to. Each one: who has it, how they solve it today, what proves people pay.",
+    "Use store_lookup.py search to find the apps already serving each problem, and prefer markets where an app already earns well: a strong competitor is proof of demand, not a reason to stop.",
+    "Write each problem as one sentence from the user's side, not as a feature.",
+    "Already have an idea? Write down the problem behind it, plus two or three sharper versions for a narrower group, and move on."
+   ],
+   "read": [
+    "benji-idea/references/ideas-where-good-ideas-come-from.md",
+    "benji-idea/references/ideas-start-where-the-money-already-is.md",
+    "benji-idea/references/rule-proof-of-demand.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "problems",
+     "description": "Each problem: { problem, who, how they solve it today, proof people pay (a competitor, a price, a review) }.",
+     "required": true
+    },
+    {
+     "key": "notes",
+     "description": "Anything the user learned on the way.",
+     "required": false
+    }
+   ],
+   "doneWhen": [
+    "20 or more problems, each with who has it; or the problem behind an idea they already have, plus two or three sharper versions",
+    "The best ones have a named paying competitor or price as proof"
+   ],
+   "skill": "benji-idea",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s1-score-ideas",
+   "stage": 1,
+   "title": "Score the ideas",
+   "goal": "Score the best 5 ideas with the idea scorecard and keep only the ones that pass.",
+   "ask": [
+    "Which of these problems could you reach the people for, and which have you seen up close?"
+   ],
+   "instructions": [
+    "Turn the best problems (up to 5; one idea plus two or three sharper versions is fine) into app ideas: who, problem, the one result the app gives.",
+    "Score each with calc.py idea, line by line, with evidence for every 2. Lines the user can't answer yet are 0 or 1, never a hopeful 2.",
+    "Say why each failing idea fails, using the line that sank it. A 0 on line 1 or line 7 parks the idea whatever the total."
+   ],
+   "read": [
+    "benji-idea/references/ideas-score-your-shortlist-before-you-write-code.md",
+    "benji-idea/references/rule-idea-scorecard.md"
+   ],
+   "calculators": [
+    "idea"
+   ],
+   "output": [
+    {
+     "key": "ideas",
+     "description": "The scored ideas: { idea, who, problem, result, score, verdict, reasons }.",
+     "required": true
+    },
+    {
+     "key": "shortlist",
+     "description": "The ideas worth a market check, best first, each with its score. Write \"none\" when nothing scored 11 or more.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "Every idea has a calculator score",
+    "Nothing on the shortlist scored under 11 or has a 0 on line 1 or line 7"
+   ],
+   "skill": "benji-idea",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s1-check-market",
+   "stage": 1,
+   "title": "Check the market",
+   "goal": "Prove the shortlisted ideas have paying demand: competitors, their prices, their reviews and what users hate.",
+   "ask": [
+    "Which country will you launch in first? (The US store unless you say otherwise.)"
+   ],
+   "instructions": [
+    "For each shortlisted idea take the top 3 to 5 competing apps from store_lookup.py search and look at each one's page: price and plans, rating, number of ratings.",
+    "Read their newest reviews with store_lookup.py reviews. Collect what people praise, and what they complain about in their own words.",
+    "Look for a gap: a group the leaders serve badly, a complaint nobody fixes, a much sharper angle.",
+    "Revenue figures need an app-analytics site such as Sensor Tower; ask the user to look, or leave the figure marked unknown. Never invent one.",
+    "Score the idea again with what you learned: many similar apps with hardly any ratings and no visible payer is a reason to lower line 1, not to raise it."
+   ],
+   "read": [
+    "benji-idea/references/ideas-get-cheap-proof-before-you-build.md",
+    "benji-idea/references/ideas-benchmarks-and-numbers.md",
+    "benji-idea/references/rule-proof-of-demand.md",
+    "benji-idea/references/rule-paid-floor.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "markets",
+     "description": "Per idea: competitors { name, price, rating, ratings, praise, complaints }, the gap, how strong the demand looks, and the new score.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "Each shortlisted idea has at least 3 named competitors with prices",
+    "Each has a stated gap or angle"
+   ],
+   "skill": "benji-idea",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s1-decide",
+   "stage": 1,
+   "title": "Pick one and write the angle",
+   "goal": "Choose one idea and write its angle in one paragraph.",
+   "ask": [
+    "Which idea do you want to spend the next weeks on, now that you've seen the scores and the market?"
+   ],
+   "instructions": [
+    "Say plainly what the score and the market say, and recommend one of three: go (16 or more, no knockout), test first (11 to 15, or a doubt that a cheap test settles), or drop.",
+    "Test first means exactly that: choose the cheapest test from the templates (interviews, a test page, a video, pre-orders), write down the number that counts as a pass, and stop here until it has run.",
+    "Check the name: store_lookup.py search \"<name>\". Taken by a live app, or close to a known brand? Pick another now, before it is in the bundle id.",
+    "Agree the kill date and what has to be true by then."
+   ],
+   "read": [
+    "benji-idea/references/ideas-take-many-small-bets-then-go-all-in-on-the-winner.md",
+    "benji-idea/references/ideas-shape-the-idea-so-you-can-explain-it-in-one-sentence.md",
+    "benji-idea/references/rule-idea-scorecard.md",
+    "benji-idea/references/rule-decide-by-day-14.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "decision",
+     "description": "go, test or drop.",
+     "required": true
+    },
+    {
+     "key": "idea",
+     "description": "The idea this is about.",
+     "required": true
+    },
+    {
+     "key": "angle",
+     "description": "One paragraph: who, problem, result, why better, how they find it.",
+     "required": true
+    },
+    {
+     "key": "test",
+     "description": "For test: the cheap test, the number that counts as a pass, and the result once it has run.",
+     "required": false
+    },
+    {
+     "key": "name",
+     "description": "The working name, and what the name search showed.",
+     "required": false
+    },
+    {
+     "key": "killDate",
+     "description": "The date to decide by, and what has to be true.",
+     "required": false
+    },
+    {
+     "key": "risks",
+     "description": "The biggest unknowns to test early.",
+     "required": false
+    }
+   ],
+   "doneWhen": [
+    "The decision follows the score, or the user chose otherwise knowing what it says",
+    "The angle names a specific group of people, not 'everyone'",
+    "A test-first idea has a passed test"
+   ],
+   "skill": "benji-idea",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s2-mvp-scope",
+   "stage": 2,
+   "title": "Scope the MVP",
+   "goal": "Fill in the MVP canvas: the core value and the smallest feature set that delivers it.",
+   "ask": [
+    "What must someone be able to do in their first session for the app to be worth paying for?",
+    "How many hours a week can you give this?"
+   ],
+   "instructions": [
+    "Fill in the version one brief (templates-build) with the user: person, promise, core loop, first win, reason to return, what they pay for, in version one, later.",
+    "Cut every feature that isn't needed for the core result. Onboarding, the paywall and analytics are must-haves; everything else waits for data."
+   ],
+   "read": [
+    "benji-build/references/build-scope-version-one-before-you-open-a-tool.md",
+    "benji-idea/references/rule-decide-by-day-14.md",
+    "benji-build/references/templates-build.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "brief",
+     "description": "The version one brief, filled in.",
+     "required": true
+    },
+    {
+     "key": "mustHave",
+     "description": "The must-have features.",
+     "required": true
+    },
+    {
+     "key": "later",
+     "description": "What waits, and why.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "The must-have list fits about 40 hours of work, and the calendar date that means at the user's hours is written down",
+    "Onboarding, paywall and analytics are in it"
+   ],
+   "skill": "benji-plan",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "stage": 2,
+   "skill": "benji-build",
+   "title": "Pick the starting point",
+   "goal": "Decide whether to start from a finished starter app or build from scratch.",
+   "ask": [
+    "Do you have access to the starter apps? (They come with the membership. Not sure is fine: start_app.py readme base finds out.)"
+   ],
+   "instructions": [
+    "Compare the idea's daily action with the starter app catalogue and name the closest one, or `base` if the app fits the same shape (iPhone, works offline, subscription) but no niche matches.",
+    "Read the closest app's own page with start_app.py readme <folder>: its screens, free limits and assumptions. Check what it takes for granted about the user's day and habits, such as when a new day starts.",
+    "Choose the custom track when the app needs accounts, shared or synced data, a server-side AI feature or Android in version one. It costs weeks, not days, so say that plainly.",
+    "Record the choice with project.py track template or project.py track custom: it decides which steps come next."
+   ],
+   "read": [
+    "benji-build/references/build-choose-your-stack.md",
+    "benji-build/references/templates.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "track",
+     "description": "template or custom.",
+     "required": true
+    },
+    {
+     "key": "startFrom",
+     "description": "The starter app's folder name, base, or the stack chosen.",
+     "required": true
+    },
+    {
+     "key": "why",
+     "description": "One or two sentences.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "The track is set in the project file",
+    "The user knows what they gain and give up with this choice"
+   ],
+   "id": "s2-pick-start",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s2-screens",
+   "stage": 2,
+   "title": "Map the screens and the flow",
+   "goal": "Every screen of the MVP, the onboarding flow and where the paywall sits.",
+   "ask": [
+    "Which apps do you like the look and feel of?"
+   ],
+   "instructions": [
+    "List every screen with its purpose and what is on it, then the flow from first open to the core result.",
+    "On the template track, start from the app's existing screens (start_app.py readme <folder> lists them) and mark each one keep, change or remove. Add at most what the brief's must-haves need.",
+    "Design onboarding to lead to the paywall right after the user feels the value: their goal, name and answers come back to them on the last step."
+   ],
+   "read": [
+    "benji-plan/references/design-the-first-10-seconds.md",
+    "benji-plan/references/design-foundations-layout-spacing-type-color-and-icons.md",
+    "benji-money/references/paywalls-design-an-onboarding-that-sells.md",
+    "benji-money/references/rule-paywall-screen.md",
+    "benji-plan/references/rule-motion-house-rules.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "screens",
+     "description": "Each screen: { name, purpose, elements }.",
+     "required": true
+    },
+    {
+     "key": "flow",
+     "description": "First open → core result → paywall, step by step.",
+     "required": true
+    },
+    {
+     "key": "style",
+     "description": "Colours, type and references.",
+     "required": false
+    }
+   ],
+   "doneWhen": [
+    "Every must-have feature has a screen",
+    "The paywall's place in the flow is decided"
+   ],
+   "skill": "benji-plan",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s2-data-model",
+   "stage": 2,
+   "title": "Design the data",
+   "goal": "The tables, fields and who can read what, before any code.",
+   "ask": [
+    "Does a user need an account? Is any data shared between users?"
+   ],
+   "instructions": [
+    "List each table with its fields and how tables link; mark what belongs to one user.",
+    "Plan row-level security from the start: a user reads only their own rows."
+   ],
+   "read": [
+    "benji-build/references/build-scope-version-one-before-you-open-a-tool.md",
+    "benji-build/references/build-choose-your-stack.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "tables",
+     "description": "Each table: { name, fields, owner }.",
+     "required": true
+    },
+    {
+     "key": "security",
+     "description": "Who can read and write what.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "Every screen's data has a table",
+    "Every table says who can read it"
+   ],
+   "skill": "benji-plan",
+   "tracks": [
+    "custom"
+   ]
+  },
+  {
+   "id": "s2-build-spec",
+   "stage": 2,
+   "title": "Write the AI build spec",
+   "goal": "A spec an AI coding agent can build and check against.",
+   "ask": [],
+   "instructions": [
+    "Copy build-spec.md into the user's project as docs/spec.md and fill it from the brief and the screens: every feature with acceptance criteria and a test.",
+    "On the template track the spec is the list of changes to the starter app, not a description of the whole app.",
+    "Any AI feature: read rule-ai-cost-per-subscriber in benji-build and run calc.py aicost before it goes in."
+   ],
+   "read": [
+    "benji-build/references/build-choose-your-stack.md",
+    "benji-plan/references/design-give-your-ai-builder-taste.md",
+    "benji-plan/references/templates-design.md",
+    "benji-plan/assets/build-spec.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "spec",
+     "description": "Where the spec is (docs/spec.md) and its three most important lines. Not the whole text.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "Every must-have feature has acceptance criteria and a test"
+   ],
+   "skill": "benji-plan",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s3-setup-agent",
+   "stage": 3,
+   "title": "Set up the agent and the project",
+   "goal": "Tools installed, the project created and the agent's context files filled in.",
+   "ask": [
+    "Which AI coding tool do you use (Claude Code, Cursor, another)? Mac or Windows? iOS, Android or both?"
+   ],
+   "instructions": [
+    "Run doctor.sh and fix what it reports, one item at a time, with the user doing anything that needs their password or Apple ID.",
+    "On the custom track, create the project and fill in the rules file and docs (brief, spec, design, events) from templates-build so every later session starts with the same context. On the template track the starter app brings its own AGENTS.md."
+   ],
+   "read": [
+    "benji-build/references/build-set-up-your-ai-workspace.md",
+    "benji-build/references/build-choose-your-stack.md",
+    "benji-build/references/templates-build.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "stack",
+     "description": "Tools and frameworks chosen.",
+     "required": true
+    },
+    {
+     "key": "contextFiles",
+     "description": "Which context files are in place.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "doctor.sh shows no missing required tool",
+    "On the custom track, the empty project builds and runs"
+   ],
+   "skill": "benji-build",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "stage": 3,
+   "skill": "benji-build",
+   "tracks": [
+    "template"
+   ],
+   "title": "Copy the starter app and make it theirs",
+   "goal": "The user's own copy of the starter app, with their name, bundle id, colours and links, building cleanly.",
+   "ask": [
+    "What is the app called?",
+    "Do you own a web address? The bundle id is usually that address backwards (com.yourname.yourapp) and is permanent once the app is in App Store Connect. No address: use com.<your name>.<app>.",
+    "Which accent colour?",
+    "Which support email should people write to?"
+   ],
+   "instructions": [
+    "Run start_app.py with the answers. It copies the app, rebrands it and type-checks it.",
+    "The Terms and Privacy pages can come later: leave them out now, and ship_check.py keeps reminding you.",
+    "Put the new folder in git (git init, then a first commit) so every later change can be undone. Keep the repository private.",
+    "Open the project in Xcode, run it once and walk through onboarding, paywall and the main screens with the practice purchase before changing anything.",
+    "Then change what makes it theirs, in this order: onboarding questions and copy, paywall copy, icon, art and name in the text, then colours and type. A renamed template is not an app: Apple rejects near-identical apps, and nobody shares a clone."
+   ],
+   "read": [
+    "benji-build/references/rebrand.md",
+    "benji-build/references/templates.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "appFolder",
+     "description": "Where the user's copy lives.",
+     "required": true
+    },
+    {
+     "key": "identity",
+     "description": "Name, bundle id, accent, support email, Terms and Privacy links.",
+     "required": true
+    },
+    {
+     "key": "changes",
+     "description": "What was changed so the app is their own.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "scripts/check.sh passes in the new folder",
+    "The app runs under its new name",
+    "Onboarding, paywall copy and icon are the user's own, not the template's"
+   ],
+   "id": "s3-start-app"
+  },
+  {
+   "id": "s3-build-core",
+   "stage": 3,
+   "title": "Build the core, feature by feature",
+   "goal": "Every must-have feature built and working, one at a time.",
+   "ask": [
+    "Which feature first? (Start with the one that delivers the core result.)"
+   ],
+   "instructions": [
+    "Not in git yet? git init and commit before the first change.",
+    "One feature at a time: plan it, build it, test it, commit it, then the next. Never start a feature while the last one is broken.",
+    "Hold every screen to quality-bar.md before calling it done.",
+    "Failed twice on the same problem? Stop, say what was tried, and propose a different plan."
+   ],
+   "read": [
+    "benji-build/references/build-the-build-loop-plan-small-steps-check-on-your-phone.md",
+    "benji-build/references/build-security-and-quality-basics-for-ai-written-code.md",
+    "benji-plan/references/rule-motion-house-rules.md",
+    "benji-build/references/quality-bar.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "features",
+     "description": "Each feature: { name, status (built, tested), notes }.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "Every must-have feature is built and tested"
+   ],
+   "skill": "benji-build",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s3-backend",
+   "stage": 3,
+   "title": "Add the backend",
+   "goal": "Database, sign-in and row-level security working.",
+   "ask": [],
+   "instructions": [
+    "Set up the backend from the data model, connect the agent to it, add sign-in, switch on row-level security and test that one user can't read another's data."
+   ],
+   "read": [
+    "benji-build/references/build-ai-features-and-what-they-cost-you.md",
+    "benji-build/references/rule-ai-cost-per-subscriber.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "backend",
+     "description": "What is set up and how security was tested.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "Sign-in works",
+    "A second test user can't read the first user's rows"
+   ],
+   "skill": "benji-build",
+   "tracks": [
+    "custom"
+   ]
+  },
+  {
+   "id": "s3-analytics",
+   "stage": 3,
+   "title": "Track the events that matter",
+   "goal": "The onboarding and purchase funnel tracked, so the numbers can be read after launch.",
+   "ask": [],
+   "instructions": [
+    "Plan the events (each onboarding step, paywall shown, trial started, purchase, the core action), wire them one at a time, and check each arrives.",
+    "The starter apps ship without analytics on purpose. Add one tool here, then update the App Store privacy answers to match."
+   ],
+   "read": [
+    "benji-build/references/build-wire-in-subscriptions-analytics-and-crash-reports.md",
+    "benji-numbers/references/numbers-track-the-right-things-from-day-one.md",
+    "benji-numbers/references/rule-three-ratios.md",
+    "benji-numbers/references/skill-mixpanel-events.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "events",
+     "description": "The event list and where each fires.",
+     "required": true
+    },
+    {
+     "key": "funnel",
+     "description": "The funnel built from them.",
+     "required": false
+    }
+   ],
+   "doneWhen": [
+    "Every funnel event shows up in the analytics tool from a real test run"
+   ],
+   "skill": "benji-numbers",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s3-device-test",
+   "stage": 3,
+   "title": "Test on a real device",
+   "goal": "The whole flow works on a real phone, from first open to the core result.",
+   "ask": [],
+   "instructions": [
+    "Install a test build on a real device, go through every screen and flow, list what breaks, fix the top problems, test again."
+   ],
+   "read": [
+    "benji-build/references/build-get-it-ready-for-review-then-iterate-fast.md",
+    "benji-plan/references/design-review-before-you-ship.md",
+    "benji-launch/references/rule-app-review-and-ratings.md",
+    "benji-build/references/quality-bar.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "issues",
+     "description": "What broke and what was fixed.",
+     "required": true
+    },
+    {
+     "key": "passed",
+     "description": "Whether the full flow passes on a device.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "The full flow passes on a real device"
+   ],
+   "skill": "benji-build",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s4-unit-economics",
+   "stage": 4,
+   "title": "Check the unit economics",
+   "goal": "Know what a customer is worth and what you can pay to get one, before setting the price.",
+   "ask": [
+    "What price are you thinking of, and how often (weekly, monthly, yearly)?",
+    "What will each user cost you to serve (AI, servers)?"
+   ],
+   "instructions": [
+    "Run the AI cost calculator if the app uses AI, then the money calculator with the planned price.",
+    "Explain the LTV, the cost to get a customer you can afford and the payback, and what has to be true for the numbers to work."
+   ],
+   "read": [
+    "benji-numbers/references/numbers-do-the-money-math-first.md",
+    "benji-numbers/references/rule-unit-economics.md",
+    "benji-idea/references/rule-paid-floor.md",
+    "benji-build/references/rule-ai-cost-per-subscriber.md"
+   ],
+   "calculators": [
+    "aicost",
+    "money"
+   ],
+   "output": [
+    {
+     "key": "costPerUser",
+     "description": "Cost to serve one user per month.",
+     "required": false
+    },
+    {
+     "key": "economics",
+     "description": "The money calculator's result and verdict.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "The money calculator's verdict is recorded",
+    "The user knows the most they can pay per customer"
+   ],
+   "skill": "benji-numbers",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s4-price",
+   "stage": 4,
+   "title": "Set the price",
+   "goal": "A price and plans that fit the market and the unit economics.",
+   "ask": [],
+   "instructions": [
+    "Use the competitors' prices from the market check and the price calculator; pick plans and a trial following the pricing rules."
+   ],
+   "read": [
+    "benji-money/references/paywalls-set-prices-you-can-defend.md",
+    "benji-money/references/paywalls-choose-your-model-hard-or-soft-paywall-trial-or-not.md",
+    "benji-money/references/rule-plans-and-starting-prices.md",
+    "benji-money/references/rule-hard-paywall-no-trial.md"
+   ],
+   "calculators": [
+    "price"
+   ],
+   "output": [
+    {
+     "key": "plans",
+     "description": "Each plan: { name, price, period, trial }.",
+     "required": true
+    },
+    {
+     "key": "why",
+     "description": "Why this price, against competitors and the economics.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "Plans and prices are set",
+    "The money calculator still passes at this price"
+   ],
+   "skill": "benji-money",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s4-store-products",
+   "stage": 4,
+   "title": "Create the store products",
+   "goal": "The subscriptions and prices created in the store and linked to the app.",
+   "ask": [],
+   "instructions": [
+    "Connect the asc tool (skill-asc-setup), then create the app record if it doesn't exist (native-release, step 2), then the subscriptions (skill-asc-subscriptions).",
+    "On the template track, create exactly the products its paywall loads: templates.md lists the package ids per app.",
+    "The user creates and keeps their own store API key. Never ask them to paste it into chat."
+   ],
+   "read": [
+    "benji-launch/references/app-store-set-up-your-accounts-and-test-builds.md",
+    "benji-money/references/rule-plans-and-starting-prices.md",
+    "benji-launch/references/skill-asc-setup.md",
+    "benji-money/references/skill-asc-subscriptions.md",
+    "benji-launch/references/native-release.md",
+    "benji-money/references/template-purchases.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "products",
+     "description": "Each product id with its price and status in the store.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "Every plan exists in the store and the app reads it"
+   ],
+   "skill": "benji-money",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s4-paywall",
+   "stage": 4,
+   "title": "Build the paywall",
+   "goal": "A paywall in the app, at the right moment of the flow, testable.",
+   "ask": [],
+   "instructions": [
+    "On the template track the paywall and purchase code already exist: connect RevenueCat with template-purchases.md, then rewrite the copy and check it against the paywall rules.",
+    "On the custom track build it with the RevenueCat or Superwall guide and place it where the flow map says.",
+    "Test a purchase, a cancel and a restore in the sandbox."
+   ],
+   "read": [
+    "benji-money/references/paywalls-build-the-paywall-screen.md",
+    "benji-money/references/paywalls-stay-inside-apple-s-rules.md",
+    "benji-money/references/paywalls-exit-offers-discounts-and-trial-plays.md",
+    "benji-money/references/rule-paywall-screen.md",
+    "benji-money/references/rule-hard-paywall-no-trial.md",
+    "benji-money/references/rule-exit-offers.md",
+    "benji-money/references/skill-superwall-paywall.md",
+    "benji-money/references/skill-revenuecat-setup.md",
+    "benji-money/references/template-purchases.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "paywall",
+     "description": "Where it shows, what it says, the plans on it.",
+     "required": true
+    },
+    {
+     "key": "sandboxTest",
+     "description": "Whether a sandbox purchase unlocked the app.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "A sandbox purchase unlocks the paid features",
+    "Restore purchases works"
+   ],
+   "skill": "benji-money",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s4-store-listing",
+   "stage": 4,
+   "title": "Make the store listing",
+   "goal": "Name, subtitle, keywords, description and screenshots that sell the result.",
+   "ask": [],
+   "instructions": [
+    "Write the listing and plan the screenshots with the listing skill; lead with the user's result, not the features."
+   ],
+   "read": [
+    "benji-launch/references/app-store-set-up-app-store-search.md",
+    "benji-launch/references/app-store-screenshots-and-the-preview-video.md",
+    "benji-launch/references/templates-app-store.md",
+    "benji-launch/references/rule-app-review-and-ratings.md",
+    "benji-launch/references/skill-app-store-listing.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "listing",
+     "description": "Name, subtitle, keywords, description.",
+     "required": true
+    },
+    {
+     "key": "screenshots",
+     "description": "The screenshot plan.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "Every listing field is filled and within the store's limits"
+   ],
+   "skill": "benji-launch",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s4-submit",
+   "stage": 4,
+   "title": "Submit for review",
+   "goal": "The app built, uploaded and submitted, with the review checklist done.",
+   "ask": [],
+   "instructions": [
+    "Run ship_check.py on the app folder and fix everything it reports.",
+    "Then follow native-release.md (SwiftUI and Xcode projects, including every starter app) or skill-eas-build-submit (Expo projects): build, upload, TestFlight, submit.",
+    "Uploads and submissions go to Apple: stop and get a clear yes before each. If review sends something back, fix that exact point and resubmit."
+   ],
+   "read": [
+    "benji-launch/references/app-store-build-it-to-pass-app-review.md",
+    "benji-launch/references/app-store-submit-for-review-and-release.md",
+    "benji-launch/references/rule-app-review-and-ratings.md",
+    "benji-launch/references/skill-asc-release.md",
+    "benji-launch/references/skill-eas-build-submit.md",
+    "benji-launch/references/native-release.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "checklist",
+     "description": "The ship check result and the review checklist, ticked.",
+     "required": true
+    },
+    {
+     "key": "status",
+     "description": "Submitted, in review, rejected (with the reason) or live.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "The app is submitted, or live"
+   ],
+   "skill": "benji-launch",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s5-connect-sources",
+   "stage": 5,
+   "title": "Connect the numbers",
+   "goal": "Ads, revenue, paywall and analytics connected so the numbers can be read in one place.",
+   "ask": [
+    "Which of these do you use: App Store Connect, RevenueCat, Superwall, Mixpanel, Meta ads?",
+    "Is the paywall hard (no way past) or soft, is there a trial, and how long is the onboarding?",
+    "How many hours a week can you give this?"
+   ],
+   "instructions": [
+    "List where each number lives: revenue and trials (RevenueCat or App Store Connect), the funnel (the analytics tool), ads (Ads Manager), views (each social account).",
+    "If the user has Benji App OS, connect it (connect-benji-app-os.md) and check the app shows its sources. Otherwise set up the weekly dashboard sheet from templates-numbers and fill it by hand."
+   ],
+   "read": [
+    "benji-grow/references/ads-set-up-meta-and-tracking.md",
+    "benji-numbers/references/templates-numbers.md",
+    "benji/references/connect-benji-app-os.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "sources",
+     "description": "Each number and where it is read from, or \"unknown\" and how to start measuring it.",
+     "required": true
+    },
+    {
+     "key": "setup",
+     "description": "Paywall type, trial, plans and prices, onboarding length, store fee, hours a week.",
+     "required": false
+    }
+   ],
+   "doneWhen": [
+    "Views, installs, paywall views, purchases, revenue and spend each have a source, or are written down as unknown with a plan"
+   ],
+   "skill": "benji-numbers",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s5-read-numbers",
+   "stage": 5,
+   "title": "Read the numbers",
+   "goal": "Know the app's CAC, LTV, payback and funnel, and whether they work.",
+   "ask": [
+    "What are the last 28 days of: views, installs, people who reached the paywall, people who paid, revenue after the store fee, ad spend?"
+   ],
+   "instructions": [
+    "Run calc.py ratios on the funnel. Use only installs that came from the views you count: installs from search or ads make the first ratio look better than it is.",
+    "Run calc.py money with the cost per install of PAID traffic (ad spend divided by installs from ads). Spend divided by all installs hides a losing ad. No figure for it? Say so and leave the money verdict out.",
+    "Judge installs that pay against the right kind of paywall: around 10% for hard, around 2% for soft (rule-hard-paywall-no-trial).",
+    "Name the FIRST step below target, going down the funnel, not the one with the biggest gap. Mark anything the user doesn't have as unknown instead of guessing it."
+   ],
+   "read": [
+    "benji-numbers/references/numbers-tell-whether-the-app-works.md",
+    "benji-numbers/references/rule-three-ratios.md",
+    "benji-numbers/references/rule-unit-economics.md",
+    "benji-money/references/rule-hard-paywall-no-trial.md"
+   ],
+   "calculators": [
+    "ratios",
+    "money"
+   ],
+   "output": [
+    {
+     "key": "numbers",
+     "description": "The period, and every number used: views, installs, paywall views, payers, revenue, spend, the rates, and which inputs were defaults or unknown.",
+     "required": true
+    },
+    {
+     "key": "weakest",
+     "description": "The first step below target, with its figure.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "The first step below target is named, with its figure",
+    "Unknown numbers are listed, with how to get them"
+   ],
+   "skill": "benji-numbers",
+   "repeats": true,
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s5-find-leak",
+   "stage": 5,
+   "title": "Find the leak and fix it",
+   "goal": "The biggest problem found and one fix shipped.",
+   "ask": [],
+   "instructions": [
+    "Go down the funnel in order: views to installs, installs to paywall, paywall to paid, paid to retained. The first step below target is the one to fix; ignore everything after it.",
+    "Pick one fix, ship it, and write down which number should move, by how much, by when."
+   ],
+   "read": [
+    "benji-money/references/paywalls-know-your-3-numbers-first.md",
+    "benji-numbers/references/rule-three-ratios.md",
+    "benji-money/references/rule-paywall-tests.md"
+   ],
+   "calculators": [],
+   "output": [
+    {
+     "key": "problem",
+     "description": "The problem, with its numbers.",
+     "required": true
+    },
+    {
+     "key": "fix",
+     "description": "The one fix, and whether it has shipped (with the date).",
+     "required": true
+    },
+    {
+     "key": "expect",
+     "description": "Which number should move, by how much, and the date to look again.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "One fix has shipped, or has a date it will ship",
+    "The number that should move, by how much, and the date to look again are written down"
+   ],
+   "skill": "benji-numbers",
+   "repeats": true,
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s5-content-creators",
+   "stage": 5,
+   "title": "Grow with content and creators",
+   "goal": "A content and creator plan that pays back.",
+   "ask": [
+    "Will you post yourself, work with creators, or both?"
+   ],
+   "instructions": [
+    "Plan posts and creator deals with the post and creator calculators; judge each by what a customer from it costs."
+   ],
+   "read": [
+    "benji-grow/references/content-step-2-find-formats-that-already-work.md",
+    "benji-grow/references/creators-do-the-maths-first.md",
+    "benji-grow/references/creators-choose-your-program-model.md",
+    "benji-grow/references/rule-creator-deal-maths.md",
+    "benji-grow/references/rule-creator-kill-keep.md",
+    "benji-grow/references/rule-content-weekly-review.md"
+   ],
+   "calculators": [
+    "post",
+    "creator"
+   ],
+   "output": [
+    {
+     "key": "plan",
+     "description": "Posting plan and creator deals with their target cost per customer.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "Each channel has a target cost per customer"
+   ],
+   "skill": "benji-grow",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s5-first-ads",
+   "stage": 5,
+   "title": "Run the first ad test",
+   "goal": "A first ad test set up by the rules, judged by spend against the target cost per customer.",
+   "ask": [
+    "What total budget can you lose on a test without it hurting?"
+   ],
+   "instructions": [
+    "Check readiness first: about 75% of installs reach the paywall and about 1 in 10 of those pay. Far below that, fix the funnel before buying traffic.",
+    "Plan the test with calc.py adtest: genuinely different concepts, judged by spend, never by days. Write the kill rule down before launch.",
+    "Study competitors' long-running ads for proven formats. Copy the format only, never their assets, names or people.",
+    "You plan and prepare. The user launches, and nothing spends money without their clear yes."
+   ],
+   "read": [
+    "benji-grow/references/ads-are-you-ready-for-paid-ads.md",
+    "benji-grow/references/ads-make-ads-worth-testing.md",
+    "benji-grow/references/rule-first-ad-test-500.md",
+    "benji-grow/references/playbook-meta-ads.md",
+    "benji-grow/references/playbook-awareness-ladder.md"
+   ],
+   "calculators": [
+    "adtest"
+   ],
+   "output": [
+    {
+     "key": "plan",
+     "description": "Budget, concepts, kill and keep rules.",
+     "required": true
+    },
+    {
+     "key": "results",
+     "description": "Each ad's result once it has spent enough.",
+     "required": false
+    }
+   ],
+   "doneWhen": [
+    "The plan has a budget, concepts, a kill rule and a decision date, written down before launch"
+   ],
+   "skill": "benji-grow",
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  },
+  {
+   "id": "s5-weekly-review",
+   "stage": 5,
+   "title": "Review every week: kill, keep, scale",
+   "goal": "A weekly habit: read the numbers, judge each ad, decide, and pick the next fix.",
+   "ask": [],
+   "instructions": [
+    "Every week, 30 minutes, same time: fill the numbers, name the first broken step, judge every running ad with calc.py adjudge, cut losers, raise steady winners about 20%, pick one next fix.",
+    "Decide on weekly data against rules written in advance. Finish with project.py save --done every week: earlier weeks are kept, and project.py history s5-weekly-review shows them."
+   ],
+   "read": [
+    "benji-numbers/references/numbers-your-weekly-operating-system.md",
+    "benji-numbers/references/rule-kill-keep-scale-app.md",
+    "benji-grow/references/rule-judge-and-scale-ads.md",
+    "benji-grow/references/rule-content-weekly-review.md"
+   ],
+   "calculators": [
+    "adjudge"
+   ],
+   "output": [
+    {
+     "key": "week",
+     "description": "The week reviewed, and its numbers.",
+     "required": true
+    },
+    {
+     "key": "decisions",
+     "description": "Kill, keep and scale decisions with their numbers.",
+     "required": true
+    },
+    {
+     "key": "nextFix",
+     "description": "The one main bet for next week, with a date.",
+     "required": true
+    }
+   ],
+   "doneWhen": [
+    "Every running ad and test has a decision this week",
+    "One main bet for next week, with a date"
+   ],
+   "skill": "benji-numbers",
+   "repeats": true,
+   "tracks": [
+    "template",
+    "custom"
+   ]
+  }
+ ]
+}

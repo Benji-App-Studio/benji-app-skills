@@ -1,0 +1,16 @@
+{
+  "name": "benji",
+  "owner": { "name": "Benji App Studio", "url": "https://club.benji.app" },
+  "description": "Benji's method for building apps that earn, as skills for an AI coding agent.",
+  "plugins": [
+    {
+      "name": "benji",
+      "source": "./",
+      "description": "From idea to a live, earning iPhone app: score ideas, plan, start from 30 finished apps, price, publish, grow and read the numbers.",
+      "version": "1.0.0",
+      "author": { "name": "Benji App Studio" },
+      "category": "development",
+      "keywords": ["ios", "app-store", "swiftui", "subscriptions", "paywall", "aso", "growth"]
+    }
+  ]
+}

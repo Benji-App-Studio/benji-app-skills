@@ -1,0 +1,80 @@
+# The starter apps
+
+30 finished native iPhone apps (SwiftUI, iOS 26, Swift 6), one per niche, plus `base`, the empty starting point (onboarding, a hard paywall with `$rc_weekly` and `$rc_annual`, Settings). All of them run offline with a practice purchase built in, so the whole app can be clicked through before any key exists.
+
+Copy one into the user's own folder with `scripts/start_app.py` (never edit the templates checkout itself). `Folder` is the name the script takes.
+
+| Folder | App | Niche | Paywall | Packages the paywall loads (`trial`: days of free trial) | System permissions |
+|---|---|---|---|---|---|
+| `affirmations` | Marigold | Daily affirmations | soft | `$rc_annual` (trial 3) | PhotoLibraryAdd |
+| `baby-tracker` | Nestling | Baby tracker | soft (a 7-day trial runs inside the app, then it turns read-only) | `$rc_weekly`, `$rc_annual` (trial 7) | none |
+| `brain-training` | Brightwit | Brain-training mini-games | soft | `$rc_weekly` (trial 3), `$rc_annual` | none |
+| `breathwork` | Ebbly | Breathing exercises | hard | `$rc_annual` (trial 7), `$rc_monthly` | HealthShare, HealthUpdate |
+| `calorie-counter` | BiteCount | Calorie counter | soft | `$rc_annual`, `family_annual`, `$rc_monthly`, `offer_annual` | none |
+| `coloring-book` | Inkbloom | Coloring book | soft | `$rc_weekly` (trial 7), `$rc_annual` (paid intro offer, 30 days) | PhotoLibraryAdd |
+| `daily-planner` | Dayline | Daily planner | soft | `$rc_monthly`, `$rc_annual` (trial 3), `$rc_lifetime` | none |
+| `dog-training` | Goodpup | Dog training | soft | `$rc_weekly` (trial 3), `$rc_three_month`, `$rc_six_month`, `$rc_annual` | LocationWhenInUse, PhotoLibrary |
+| `expense-tracker` | Tallyo | Budget and expense tracker | soft | `$rc_lifetime` | none |
+| `face-yoga` | Supple | Face yoga and skin diary | soft | `$rc_weekly` (trial 3), `$rc_three_month` (trial 3) | Camera |
+| `fasting-timer` | Lean Hours | Intermittent fasting timer | soft | `$rc_annual`, `$rc_three_month`, `$rc_monthly`, `offer_annual` | none |
+| `flashcards` | Recallo | Flashcards | soft | `$rc_monthly`, `$rc_annual` (trial 3), `$rc_lifetime` | none |
+| `focus-timer` | Deepflow | Focus timer | soft | `$rc_monthly`, `$rc_annual`, `$rc_lifetime` | none |
+| `gratitude` | Thankly | Gratitude journal | soft | `$rc_annual` (trial 7), `$rc_monthly` | Microphone |
+| `habit-tracker` | Daily Dots | Habit tracker | soft | `$rc_annual` (trial 7), `$rc_weekly` | none |
+| `home-workout` | Rally | Seven-minute workouts | soft | `$rc_annual` (trial 7), `$rc_weekly` | HealthShare, HealthUpdate |
+| `kegel` | Holdfast | Kegel / pelvic floor trainer for men | soft | `$rc_monthly`, `$rc_six_month`, `yearly_offer` | none |
+| `migraine-diary` | Hushday | Migraine and headache diary | soft | `$rc_monthly`, `$rc_annual`, `annual_trial` (trial 7) | none |
+| `mood-journal` | Daymood | Mood journal | soft | `$rc_weekly` (trial 7) | none |
+| `period-tracker` | Petalday | Period tracker | soft | `$rc_weekly`, `$rc_annual` (trial 7) | none |
+| `quit-habit` | Clearstreak | Quit smoking / vaping / drinking | soft | `$rc_three_month`, `$rc_annual` (trial 3), `$rc_lifetime` | none |
+| `reading-log` | Shelfmark | Reading log / book tracker | soft | `$rc_monthly`, `$rc_annual`, `$rc_lifetime`, `offer_annual` | PhotoLibraryAdd |
+| `retro-camera` | Grainbox | Retro film camera and photo lab | soft | `$rc_weekly` (trial 3), `$rc_annual` | Camera, PhotoLibraryAdd |
+| `sketchbook` | Quire | Sketchbook | soft | `$rc_weekly` (trial 7), `weekly_direct`, `$rc_annual` (trial 7), `annual_direct` | PhotoLibraryAdd |
+| `sleep-sounds` | Nightmix | Sleep sounds | soft | `$rc_annual` (trial 7), `$rc_monthly`, `$rc_weekly` | none |
+| `step-counter` | Stridely | Step counter | hard | `$rc_annual` (trial 7), `$rc_monthly` | HealthShare, LocationWhenInUse, Motion |
+| `stretching` | Lithe | Stretching and mobility | soft | `$rc_annual` (trial 7), `$rc_monthly` | Camera, HealthShare, HealthUpdate, PhotoLibrary |
+| `tuner` | Tonic | Guitar, bass, ukulele and violin tuner with lessons and chord tools | soft | `$rc_weekly` (trial 3), `$rc_annual` | Microphone |
+| `water-reminder` | Sipwell | Water reminder | soft | `$rc_lifetime`, `$rc_annual` (trial 7), `annual_no_trial` | none |
+| `workout-log` | Setlog | Workout log | soft | `$rc_weekly`, `$rc_annual` (trial 7) | none |
+
+**Paywall:** `soft` has a close button and a free version behind it; `hard` has neither. **Packages** are the exact RevenueCat package ids in the default offering (entitlement `pro`); every one of them needs a product, or that plan won't show. Prices in the code are samples for the practice purchase only: real prices come from App Store Connect. An app that reads Apple Health also needs the HealthKit capability on its App ID; Xcode's automatic signing adds it. Notifications are asked for inside the app and need no entry here.
+
+## What each one does
+
+- **Marigold** (`affirmations`): A full-screen feed of themed cards; topics weighted by a 24-step quiz; themes, alternate icons, reminders and a widget, all offline
+- **Nestling** (`baby-tracker`): Feeds with a per-side timer that survives relaunch, sleep, diapers and twenty log kinds, plus an optional postpartum profile, History grid, Trends and local reminders
+- **Brightwit** (`brain-training`): Six one-minute games (memory, speed, attention, maths, words, logic) with Pip the fox, daily workouts and streaks, self-checks, skill radar and achievements, all offline
+- **Ebbly** (`breathwork`): Goal-based breaths with an animated orb, cues and haptics; a breath-hold lung test, streaks and a hard trial paywall, all offline
+- **BiteCount** (`calorie-counter`): A nutrition-label look; a calories-left ring with macro rings that move on every log
+- **Inkbloom** (`coloring-book`): Tap an area and the paint stops at the lines; eight brushes painted in Core Graphics; 32 checked pages, photo import, everything saved on the phone
+- **Dayline** (`daily-planner`): A colourful day timeline with named free time, a "now" countdown, a quarter-hour time wheel, and an Inbox you swipe onto days
+- **Goodpup** (`dog-training`): A dog quiz that builds a daily path of lessons, a real clicker, a command trainer with a timer, walks on a map, a care calendar and calming sounds, with Biscuit the puppy in 33 poses, fully offline
+- **Tallyo** (`expense-tracker`): A serif "left today" number over a month runway; a ledger-page onboarding; a built-in keypad
+- **Supple** (`face-yoga`): Mira, a gouache coach, breathes with every rep; pick areas on a face; progress photos stay on the phone
+- **Lean Hours** (`fasting-timer`): Night-sky, dark-first; hold to start a fast; the ring turns gold at the goal
+- **Recallo** (`flashcards`): Your own cards and nine starter decks we wrote, scheduled with on-device SM-2 spaced repetition: study with Not quite / Got it, type-the-answer, speech, streaks, CSV import and export, fully offline
+- **Deepflow** (`focus-timer`): Turn a kitchen-timer dial to set the minutes; it unwinds while you work
+- **Thankly** (`gratitude`): Pastel-paper journal with daily prompts, photos and streaks; affirmation decks and your own folders with a player and on-device voice recording; Daily Zen quotes and notes; vision boards of your own photos with a slow reel; date-unlocked challenges; local reminders; 9-step onboarding and a soft paywall with a trial timeline
+- **Daily Dots** (`habit-tracker`): Press and hold a habit tile to fill its ring; a year grid per habit
+- **Rally** (`home-workout`): Bodyweight circuits with a drawn partner (Juno or Remy) who demonstrates and calls out every move; a plan from a 14-step onboarding, streak hearts, optional Apple Health saving, all offline
+- **Holdfast** (`kegel`): A dark forge with bronze-statue art; a 15-step quiz with before/after; daily plan timeline; a full-screen player whose ember pulse closes for every squeeze, with haptics; bundled articles and FAQ; soft paywall (no trial) plus a 60%-off countdown offer
+- **Hushday** (`migraine-diary`): A dusk-teal diary with a flat-illustrated character; a quick-step attack log with a pain face and a tappable drawn head; records calendar coloured by pain; Swift Charts reports; a doctor PDF made on the phone; local medication follow-ups; soft paywall with a 7-day trial
+- **Daymood** (`mood-journal`): Drag a face along an arc and the page takes the mood's wash; a year in pixels
+- **Petalday** (`period-tracker`): A one-button countdown hero with Posy beside it; a calendar of logged, predicted, fertile and ovulation days; a + tab that opens any day's log
+- **Clearstreak** (`quit-habit`): A counter that rolls every second, money kept, a breathing circle for cravings
+- **Shelfmark** (`reading-log`): Warm paper and a hedgehog mascot; books added by hand with a cover photo, a full-screen session timer with a wrap-up, goals, streak, Swift Charts stats, leaves that buy colour looks; soft paywall plus a one-time offer
+- **Grainbox** (`retro-camera`): Four drawn cameras develop each shot with a hand-tuned film; 12 films, light leaks and print borders from a Core Image colour-cube engine; collages and mixes; prints stay on the phone
+- **Quire** (`sketchbook`): A shelf of journals with painted covers; a PencilKit page with eight tools, palettes, photos under the ink and edge-swipe page turns; daily prompts, workbooks, image and PDF export, all on the phone
+- **Nightmix** (`sleep-sounds`): Mix eight real sounds; a slow mesh of coloured light takes the colours of the mix
+- **Stridely** (`step-counter`): A step ring that fills toward your goal, charts by day, week, month or year, GPS workouts, hexagon award badges and personal challenges, all from the phone's own pedometer or Apple Health, fully offline
+- **Lithe** (`stretching`): A drawn coach (Noa) hosts a 15-step chat that sets your level and program; a class library with filters, day-by-day programs and a 30-day splits challenge; a full-screen player where Noa breathes in each pose with a hold timer, spoken cues and haptics; progress photos and milestones on the phone; optional Apple Health saving; soft paywall with a free trial and trial timeline
+- **Tonic** (`tuner`): A dark neon stage with instrument art; a 4-slide onboarding with an instrument grid and mic prompt; a live needle tuner with on-device pitch detection, 7 instruments and 26 tunings, and in-tune haptics; six guitar courses that listen as you play; metronome, an 84-chord library and a chord memory game; soft paywall with a 3-day trial timeline
+- **Sipwell** (`water-reminder`): A glass with a living water surface that rises as you pour; cups one tap from any tab
+- **Setlog** (`workout-log`): A dense set table with scrub-able steppers, a draining rest timer, PR badges
+
+## Picking one
+
+- Sample reviews or figures to replace before shipping: `coloring-book`, `expense-tracker`, `face-yoga`, `fasting-timer`, `period-tracker`, `sleep-sounds`.
+- Pick by the niche of the scored idea, not by looks: colours, type, copy and art are all replaceable.
+- No template for the idea? Take the one whose *daily action* is closest (log a number, run a timer, play a routine, write an entry) or start from `base`.
+- Two people shipping the same template unchanged will both be rejected as copies or ignored. The angle, name, icon, onboarding questions, copy and screenshots must be the user's own.

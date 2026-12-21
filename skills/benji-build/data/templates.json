@@ -1,0 +1,1016 @@
+[
+ {
+  "folder": "affirmations",
+  "name": "Marigold",
+  "niche": "Daily affirmations",
+  "what": "A full-screen feed of themed cards; topics weighted by a 24-step quiz; themes, alternate icons, reminders and a widget, all offline",
+  "project": "Marigold.xcodeproj",
+  "scheme": "Marigold",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 29.99,
+    "trialDays": 3
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "2575ebc554fa7d2de45d64722175d0d18cad468b6b12341f65bead33fe951b52",
+   "26f6d523c622ea1c7ba3161560d5cff72d6e255194a40ca69a9840d40197641e",
+   "82b292a4048846f3b945a2ce47f2a2aaae235e267498d8bf97785f385658c268",
+   "8475d2a5d2103e174ecfcba24503f8386aea58e9d084b12c15da41a4e0f71d20",
+   "8dcdc8d9bf656fa949c283bc9a1437bf4226281c4d458777ee653b2e459fc495",
+   "908ef4452ee24d00e79a1b5e3503d6dc372918179e78337edac0d1a745ec87e1",
+   "e070d4f541e54ad09c7b7de9b1f8198051da6958672e24da12794c7538440c7c",
+   "f655b3773358ea89e9c303b3870869486d4c3aa3ba9a8c175042baf75794cd75",
+   "ff0e6587feb82ed310ce2eafc90c5ea4d1f06913e2fd1c58ff19307236fae501"
+  ],
+  "permissions": [
+   "PhotoLibraryAdd"
+  ]
+ },
+ {
+  "folder": "baby-tracker",
+  "name": "Nestling",
+  "niche": "Baby tracker",
+  "what": "Feeds with a per-side timer that survives relaunch, sleep, diapers and twenty log kinds, plus an optional postpartum profile, History grid, Trends and local reminders",
+  "project": "Nestling.xcodeproj",
+  "scheme": "Nestling",
+  "paywall": "soft (a 7-day trial runs inside the app, then it turns read-only)",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 4.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 39.99,
+    "trialDays": 7
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "c9203e26fbb0fdb4959b2e85758d31dc6b3193b2d11bbe3836466401ecdfe482"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "base",
+  "name": "Starter App",
+  "niche": "The empty starting point",
+  "what": "Onboarding, a hard paywall and Settings around a placeholder screen",
+  "project": "Starter.xcodeproj",
+  "scheme": "Starter",
+  "paywall": "hard",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 4.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 39.99,
+    "trialDays": 7
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "119462bb78eb240a65c869fc067ee599639b3cb5a41953f25c07b17d2a8c7e0f"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "brain-training",
+  "name": "Brightwit",
+  "niche": "Brain-training mini-games",
+  "what": "Six one-minute games (memory, speed, attention, maths, words, logic) with Pip the fox, daily workouts and streaks, self-checks, skill radar and achievements, all offline",
+  "project": "Brightwit.xcodeproj",
+  "scheme": "Brightwit",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 7.99,
+    "trialDays": 3
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 39.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "1433f52fc66cc6ba44d056b09afffc90df39fa1293dec86ab40add18764d4282"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "breathwork",
+  "name": "Ebbly",
+  "niche": "Breathing exercises",
+  "what": "Goal-based breaths with an animated orb, cues and haptics; a breath-hold lung test, streaks and a hard trial paywall, all offline",
+  "project": "Ebbly.xcodeproj",
+  "scheme": "Ebbly",
+  "paywall": "hard",
+  "plans": [
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 49.99,
+    "trialDays": 7
+   },
+   {
+    "package": "$rc_monthly",
+    "title": "Monthly",
+    "samplePrice": 9.99
+   }
+  ],
+  "health": true,
+  "sampleClaims": [],
+  "iconHashes": [
+   "fa350258bc1d6ac79b50229625bb6983042c1860f4bab013b01cfa4a86dfba58"
+  ],
+  "permissions": [
+   "HealthShare",
+   "HealthUpdate"
+  ]
+ },
+ {
+  "folder": "calorie-counter",
+  "name": "BiteCount",
+  "niche": "Calorie counter",
+  "what": "A nutrition-label look; a calories-left ring with macro rings that move on every log",
+  "project": "BiteCount.xcodeproj",
+  "scheme": "BiteCount",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_annual",
+    "title": "Yearly plan",
+    "samplePrice": 83.99
+   },
+   {
+    "package": "family_annual",
+    "title": "Family plan",
+    "samplePrice": 119.99
+   },
+   {
+    "package": "$rc_monthly",
+    "title": "1 month",
+    "samplePrice": 14.99
+   },
+   {
+    "package": "offer_annual",
+    "title": "Yearly plan",
+    "samplePrice": 20.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "fc238f8573a3c7b1771009e549dbc686a16075b10d1df4a147382fce84fc7a5a"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "coloring-book",
+  "name": "Inkbloom",
+  "niche": "Coloring book",
+  "what": "Tap an area and the paint stops at the lines; eight brushes painted in Core Graphics; 32 checked pages, photo import, everything saved on the phone",
+  "project": "Inkbloom.xcodeproj",
+  "scheme": "Inkbloom",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 4.99,
+    "trialDays": 7
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 39.99,
+    "introDays": 30
+   }
+  ],
+  "health": false,
+  "sampleClaims": [
+   "I color a page most evenings. The fills stay inside the lines and the brushes feel like real markers."
+  ],
+  "iconHashes": [
+   "4b3a90b95bdc642aff338a46666d8e1d80079355cc972fb9de29abe159c2269e"
+  ],
+  "permissions": [
+   "PhotoLibraryAdd"
+  ]
+ },
+ {
+  "folder": "daily-planner",
+  "name": "Dayline",
+  "niche": "Daily planner",
+  "what": "A colourful day timeline with named free time, a \"now\" countdown, a quarter-hour time wheel, and an Inbox you swipe onto days",
+  "project": "Dayline.xcodeproj",
+  "scheme": "Dayline",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_monthly",
+    "title": "Monthly",
+    "samplePrice": 4.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 14.99,
+    "trialDays": 3
+   },
+   {
+    "package": "$rc_lifetime",
+    "title": "Lifetime",
+    "samplePrice": 49.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "151215d1d48d0426422934696cd067046e0867074d0d08f7b2c4e82eda5bcf28"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "dog-training",
+  "name": "Goodpup",
+  "niche": "Dog training",
+  "what": "A dog quiz that builds a daily path of lessons, a real clicker, a command trainer with a timer, walks on a map, a care calendar and calming sounds, with Biscuit the puppy in 33 poses, fully offline",
+  "project": "Goodpup.xcodeproj",
+  "scheme": "Goodpup",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "1 week",
+    "samplePrice": 9.99,
+    "trialDays": 3
+   },
+   {
+    "package": "$rc_three_month",
+    "title": "3 months",
+    "samplePrice": 29.99
+   },
+   {
+    "package": "$rc_six_month",
+    "title": "6 months",
+    "samplePrice": 39.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "1 year",
+    "samplePrice": 59.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "64f4e790934d4469d3d5c224cd26e601f3502c09ecb69e8f6750dca205c619b5"
+  ],
+  "permissions": [
+   "LocationWhenInUse",
+   "PhotoLibrary"
+  ]
+ },
+ {
+  "folder": "expense-tracker",
+  "name": "Tallyo",
+  "niche": "Budget and expense tracker",
+  "what": "A serif \"left today\" number over a month runway; a ledger-page onboarding; a built-in keypad",
+  "project": "Tallyo.xcodeproj",
+  "scheme": "Tallyo",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_lifetime",
+    "title": "Lifetime",
+    "samplePrice": 9.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [
+   "Adding a purchase takes seconds and the monthly picture is clear at a glance.",
+   "Finally sticking to a budget",
+   "Seeing the loan shrink every month is so motivating.",
+   "The pretty pages make me actually open it every day. My grocery spend is down a third.",
+   "Watching my vacation fund fill up tick by tick keeps me going."
+  ],
+  "iconHashes": [
+   "e491d51dde0f55cb38e1fd707c1f38efec88add02b2779a086c55f0c0067a0ec"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "face-yoga",
+  "name": "Supple",
+  "niche": "Face yoga and skin diary",
+  "what": "Mira, a gouache coach, breathes with every rep; pick areas on a face; progress photos stay on the phone",
+  "project": "Supple.xcodeproj",
+  "scheme": "Supple",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "1 week",
+    "samplePrice": 9.99,
+    "trialDays": 3
+   },
+   {
+    "package": "$rc_three_month",
+    "title": "3 months",
+    "samplePrice": 49.99,
+    "trialDays": 3
+   }
+  ],
+  "health": false,
+  "sampleClaims": [
+   "Clear pictures, short routines. I actually keep it up.",
+   "I clench my jaw at work. The jaw and neck set is the first thing that has made me notice and let go.",
+   "I like that it is something I do with my own hands. The weekly photo keeps me honest about what has changed.",
+   "It relaxed my face, and the rest of me came along.",
+   "Sample quote — Laurence, 54",
+   "Seven minutes before bed has become the part of the day I look forward to. My face feels lighter and I sleep better for it."
+  ],
+  "iconHashes": [
+   "ce3a639114cae79e8c066694150e9620a7310e50f5906853f29186f4f1ca7cc5"
+  ],
+  "permissions": [
+   "Camera"
+  ]
+ },
+ {
+  "folder": "fasting-timer",
+  "name": "Lean Hours",
+  "niche": "Intermittent fasting timer",
+  "what": "Night-sky, dark-first; hold to start a fast; the ring turns gold at the goal",
+  "project": "LeanHours.xcodeproj",
+  "scheme": "LeanHours",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_annual",
+    "title": "12 months",
+    "samplePrice": 79.99
+   },
+   {
+    "package": "$rc_three_month",
+    "title": "3 months",
+    "samplePrice": 29.99
+   },
+   {
+    "package": "$rc_monthly",
+    "title": "1 month",
+    "samplePrice": 12.99
+   },
+   {
+    "package": "offer_annual",
+    "title": "12 months",
+    "samplePrice": 39.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [
+   "People who follow a written plan tend to stay with it longer than those who wing it.",
+   "Simple, friendly and it actually keeps me going.",
+   "The fasting ring plus the daily plan is all I need.",
+   "The timer and the daily plan made it feel easy. I just follow the ring.",
+   "Two months in and I finally have a routine I like.",
+   "say a daily plan makes it easier to stay on track."
+  ],
+  "iconHashes": [
+   "35562320bf2e967a84a7db2fa3b1fed341615b59690cd4b19da5dff3a5bfe83e"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "flashcards",
+  "name": "Recallo",
+  "niche": "Flashcards",
+  "what": "Your own cards and nine starter decks we wrote, scheduled with on-device SM-2 spaced repetition: study with Not quite / Got it, type-the-answer, speech, streaks, CSV import and export, fully offline",
+  "project": "Recallo.xcodeproj",
+  "scheme": "Recallo",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_monthly",
+    "title": "Monthly",
+    "samplePrice": 4.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Annual",
+    "samplePrice": 29.99,
+    "trialDays": 3
+   },
+   {
+    "package": "$rc_lifetime",
+    "title": "Lifetime",
+    "samplePrice": 74.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "2e95d022753fb001e164cddf9cb644b50b51c213c139519498a56ed1d79713ca"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "focus-timer",
+  "name": "Deepflow",
+  "niche": "Focus timer",
+  "what": "Turn a kitchen-timer dial to set the minutes; it unwinds while you work",
+  "project": "Deepflow.xcodeproj",
+  "scheme": "Deepflow",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_monthly",
+    "title": "Monthly",
+    "samplePrice": 1.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 14.99
+   },
+   {
+    "package": "$rc_lifetime",
+    "title": "Forever",
+    "samplePrice": 29.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "96bc95d9e819e7bd2cfe839c5d4d2756129c8cefcffc0b9f432f7dd6db30634e"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "gratitude",
+  "name": "Thankly",
+  "niche": "Gratitude journal",
+  "what": "Pastel-paper journal with daily prompts, photos and streaks; affirmation decks and your own folders with a player and on-device voice recording; Daily Zen quotes and notes; vision boards of your own photos with a slow reel; date-unlocked challenges; local reminders; 9-step onboarding and a soft paywall with a trial timeline",
+  "project": "Thankly.xcodeproj",
+  "scheme": "Thankly",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 29.99,
+    "trialDays": 7
+   },
+   {
+    "package": "$rc_monthly",
+    "title": "Monthly",
+    "samplePrice": 5.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "663cac83182727c5233c26be82e58c5bf5f367726dc710948129d261c5ea1d95"
+  ],
+  "permissions": [
+   "Microphone"
+  ]
+ },
+ {
+  "folder": "habit-tracker",
+  "name": "Daily Dots",
+  "niche": "Habit tracker",
+  "what": "Press and hold a habit tile to fill its ring; a year grid per habit",
+  "project": "DailyDots.xcodeproj",
+  "scheme": "DailyDots",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 29.99,
+    "trialDays": 7
+   },
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 2.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "a52231eeabe718464eb3a454bb3bfbc38d308730e38ec2bdde22727d1d8b25e1"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "home-workout",
+  "name": "Rally",
+  "niche": "Seven-minute workouts",
+  "what": "Bodyweight circuits with a drawn partner (Juno or Remy) who demonstrates and calls out every move; a plan from a 14-step onboarding, streak hearts, optional Apple Health saving, all offline",
+  "project": "Rally.xcodeproj",
+  "scheme": "Rally",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 39.99,
+    "trialDays": 7
+   },
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 4.99
+   }
+  ],
+  "health": true,
+  "sampleClaims": [],
+  "iconHashes": [
+   "71fee194282c99802e75c6c670b1a2fa24d1da9d98951da1585b45dba346045b"
+  ],
+  "permissions": [
+   "HealthShare",
+   "HealthUpdate"
+  ]
+ },
+ {
+  "folder": "kegel",
+  "name": "Holdfast",
+  "niche": "Kegel / pelvic floor trainer for men",
+  "what": "A dark forge with bronze-statue art; a 15-step quiz with before/after; daily plan timeline; a full-screen player whose ember pulse closes for every squeeze, with haptics; bundled articles and FAQ; soft paywall (no trial) plus a 60%-off countdown offer",
+  "project": "Holdfast.xcodeproj",
+  "scheme": "Holdfast",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_monthly",
+    "title": "1 month",
+    "samplePrice": 9.99
+   },
+   {
+    "package": "$rc_six_month",
+    "title": "6 months",
+    "samplePrice": 19.99
+   },
+   {
+    "package": "yearly_offer",
+    "title": "Yearly premium",
+    "samplePrice": 23.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "6ddf1a2702e877810f5b48c4ecaf7c4689692d0ccf6c62d11a67eafe071a3de9"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "migraine-diary",
+  "name": "Hushday",
+  "niche": "Migraine and headache diary",
+  "what": "A dusk-teal diary with a flat-illustrated character; a quick-step attack log with a pain face and a tappable drawn head; records calendar coloured by pain; Swift Charts reports; a doctor PDF made on the phone; local medication follow-ups; soft paywall with a 7-day trial",
+  "project": "Hushday.xcodeproj",
+  "scheme": "Hushday",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_monthly",
+    "title": "Monthly",
+    "samplePrice": 12.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Annual",
+    "samplePrice": 62.99
+   },
+   {
+    "package": "annual_trial",
+    "title": "Annual, 7 days free",
+    "samplePrice": 89.99,
+    "trialDays": 7
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "8ebbef03d2be4dde798136dfe6e09d03b0823b36463dc5a758fedd3710f4353c"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "mood-journal",
+  "name": "Daymood",
+  "niche": "Mood journal",
+  "what": "Drag a face along an arc and the page takes the mood's wash; a year in pixels",
+  "project": "Daymood.xcodeproj",
+  "scheme": "Daymood",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 6.99,
+    "trialDays": 7
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "9c0fe27cbd1e743c847080eda494d3a5a85e5f2c3d12dcf79f00b87ebbc8e2c9"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "period-tracker",
+  "name": "Petalday",
+  "niche": "Period tracker",
+  "what": "A one-button countdown hero with Posy beside it; a calendar of logged, predicted, fertile and ovulation days; a + tab that opens any day's log",
+  "project": "Petalday.xcodeproj",
+  "scheme": "Petalday",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 2.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 39.99,
+    "trialDays": 7
+   }
+  ],
+  "health": false,
+  "sampleClaims": [
+   "Finally a period app that feels calm. The predictions have been spot on for three months.",
+   "I love that everything stays on my phone. Posy makes logging feel less like a chore.",
+   "The cramp routine and the reminders before my period have honestly changed my week."
+  ],
+  "iconHashes": [
+   "913cfd9d401e42037fd2f59b12f13f27284ca6086b9aebff9466a1aed68d115b"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "quit-habit",
+  "name": "Clearstreak",
+  "niche": "Quit smoking / vaping / drinking",
+  "what": "A counter that rolls every second, money kept, a breathing circle for cravings",
+  "project": "Clearstreak.xcodeproj",
+  "scheme": "Clearstreak",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_three_month",
+    "title": "Quarterly",
+    "samplePrice": 14.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Annually",
+    "samplePrice": 29.99,
+    "trialDays": 3
+   },
+   {
+    "package": "$rc_lifetime",
+    "title": "Lifetime",
+    "samplePrice": 49.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "ba744a744406ca344b40dc55abfe8771a4b7543a9f07874bc9f9a22cdd2b61d8"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "reading-log",
+  "name": "Shelfmark",
+  "niche": "Reading log / book tracker",
+  "what": "Warm paper and a hedgehog mascot; books added by hand with a cover photo, a full-screen session timer with a wrap-up, goals, streak, Swift Charts stats, leaves that buy colour looks; soft paywall plus a one-time offer",
+  "project": "Shelfmark.xcodeproj",
+  "scheme": "Shelfmark",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_monthly",
+    "title": "1 month",
+    "samplePrice": 9.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "12 months",
+    "samplePrice": 29.99
+   },
+   {
+    "package": "$rc_lifetime",
+    "title": "Lifetime",
+    "samplePrice": 149.99
+   },
+   {
+    "package": "offer_annual",
+    "title": "Yearly",
+    "samplePrice": 14.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "48884df0449e26dfdb805de36e7c4719c8fd7565319db9b1230cfb4e497cbfda"
+  ],
+  "permissions": [
+   "PhotoLibraryAdd"
+  ]
+ },
+ {
+  "folder": "retro-camera",
+  "name": "Grainbox",
+  "niche": "Retro film camera and photo lab",
+  "what": "Four drawn cameras develop each shot with a hand-tuned film; 12 films, light leaks and print borders from a Core Image colour-cube engine; collages and mixes; prints stay on the phone",
+  "project": "Grainbox.xcodeproj",
+  "scheme": "Grainbox",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 6.99,
+    "trialDays": 3
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 39.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "6d48b053886dd7ad7a65c220bf8c1fd072902f302d933b7231946238fccea583"
+  ],
+  "permissions": [
+   "Camera",
+   "PhotoLibraryAdd"
+  ]
+ },
+ {
+  "folder": "sketchbook",
+  "name": "Quire",
+  "niche": "Sketchbook",
+  "what": "A shelf of journals with painted covers; a PencilKit page with eight tools, palettes, photos under the ink and edge-swipe page turns; daily prompts, workbooks, image and PDF export, all on the phone",
+  "project": "Quire.xcodeproj",
+  "scheme": "Quire",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 9.99,
+    "trialDays": 7
+   },
+   {
+    "package": "weekly_direct",
+    "title": "Weekly without the trial",
+    "samplePrice": 9.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 99.99,
+    "trialDays": 7
+   },
+   {
+    "package": "annual_direct",
+    "title": "Yearly without the trial",
+    "samplePrice": 99.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "2ad60164401c49039f44aed62e33d0af7ae76559d721b8877ca00fef716d33cd"
+  ],
+  "permissions": [
+   "PhotoLibraryAdd"
+  ]
+ },
+ {
+  "folder": "sleep-sounds",
+  "name": "Nightmix",
+  "niche": "Sleep sounds",
+  "what": "Mix eight real sounds; a slow mesh of coloured light takes the colours of the mix",
+  "project": "Nightmix.xcodeproj",
+  "scheme": "Nightmix",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 39.99,
+    "trialDays": 7
+   },
+   {
+    "package": "$rc_monthly",
+    "title": "Monthly",
+    "samplePrice": 7.99
+   },
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 2.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [
+   "I make a new mix every few nights. The timer is the part I can't do without.",
+   "Most people feel the change within **one week**",
+   "Rain on the roof and a fan, faded out after forty minutes. I was gone before it ended.",
+   "The brown noise covers the street outside. First full night in weeks."
+  ],
+  "iconHashes": [
+   "a0494712ee80adb9663c3e3f568815b62d90e930c82d852d9e398d40286d73f8"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "step-counter",
+  "name": "Stridely",
+  "niche": "Step counter",
+  "what": "A step ring that fills toward your goal, charts by day, week, month or year, GPS workouts, hexagon award badges and personal challenges, all from the phone's own pedometer or Apple Health, fully offline",
+  "project": "Stridely.xcodeproj",
+  "scheme": "Stridely",
+  "paywall": "hard",
+  "plans": [
+   {
+    "package": "$rc_annual",
+    "title": "12 months",
+    "samplePrice": 32.99,
+    "trialDays": 7
+   },
+   {
+    "package": "$rc_monthly",
+    "title": "1 month",
+    "samplePrice": 5.99
+   }
+  ],
+  "health": true,
+  "sampleClaims": [],
+  "iconHashes": [
+   "86fa7d9624df6cdd0f1455ff1a56134264e310cb72776ace18d54c080b07de22"
+  ],
+  "permissions": [
+   "HealthShare",
+   "LocationWhenInUse",
+   "Motion"
+  ]
+ },
+ {
+  "folder": "stretching",
+  "name": "Lithe",
+  "niche": "Stretching and mobility",
+  "what": "A drawn coach (Noa) hosts a 15-step chat that sets your level and program; a class library with filters, day-by-day programs and a 30-day splits challenge; a full-screen player where Noa breathes in each pose with a hold timer, spoken cues and haptics; progress photos and milestones on the phone; optional Apple Health saving; soft paywall with a free trial and trial timeline",
+  "project": "Lithe.xcodeproj",
+  "scheme": "Lithe",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 79.99,
+    "trialDays": 7
+   },
+   {
+    "package": "$rc_monthly",
+    "title": "Monthly",
+    "samplePrice": 9.99
+   }
+  ],
+  "health": true,
+  "sampleClaims": [],
+  "iconHashes": [
+   "bde6b3d5aa3c4e82ff0612885f3c012c462eedc9282f0277bf5837e27b7d4b0a"
+  ],
+  "permissions": [
+   "Camera",
+   "HealthShare",
+   "HealthUpdate",
+   "PhotoLibrary"
+  ]
+ },
+ {
+  "folder": "tuner",
+  "name": "Tonic",
+  "niche": "Guitar, bass, ukulele and violin tuner with lessons and chord tools",
+  "what": "A dark neon stage with instrument art; a 4-slide onboarding with an instrument grid and mic prompt; a live needle tuner with on-device pitch detection, 7 instruments and 26 tunings, and in-tune haptics; six guitar courses that listen as you play; metronome, an 84-chord library and a chord memory game; soft paywall with a 3-day trial timeline",
+  "project": "Tonic.xcodeproj",
+  "scheme": "Tonic",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 6.99,
+    "trialDays": 3
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 29.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "031ab9a9e6a4e5f5798a87336c6eaf28efea90c64bba76dc2fd511f294b560b3"
+  ],
+  "permissions": [
+   "Microphone"
+  ]
+ },
+ {
+  "folder": "water-reminder",
+  "name": "Sipwell",
+  "niche": "Water reminder",
+  "what": "A glass with a living water surface that rises as you pour; cups one tap from any tab",
+  "project": "Sipwell.xcodeproj",
+  "scheme": "Sipwell",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_lifetime",
+    "title": "Lifetime access",
+    "samplePrice": 24.99
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 9.99,
+    "trialDays": 7
+   },
+   {
+    "package": "annual_no_trial",
+    "title": "Yearly",
+    "samplePrice": 9.99
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "84648ae15391de7568cfecc7e7f394e9f8a98f876a8f6236b6758f4e4577a1ce"
+  ],
+  "permissions": []
+ },
+ {
+  "folder": "workout-log",
+  "name": "Setlog",
+  "niche": "Workout log",
+  "what": "A dense set table with scrub-able steppers, a draining rest timer, PR badges",
+  "project": "Setlog.xcodeproj",
+  "scheme": "Setlog",
+  "paywall": "soft",
+  "plans": [
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 2.49
+   },
+   {
+    "package": "$rc_annual",
+    "title": "Yearly",
+    "samplePrice": 29.99,
+    "trialDays": 7
+   }
+  ],
+  "health": false,
+  "sampleClaims": [],
+  "iconHashes": [
+   "5826cb72ee89011f490a2a4b1ac292ab407e8d1a570517dee16dbb9c9b9dd72a"
+  ],
+  "permissions": []
+ }
+]

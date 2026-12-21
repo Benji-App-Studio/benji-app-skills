@@ -1,0 +1,8 @@
+{
+  "name": "benji",
+  "version": "1.0.0",
+  "description": "From idea to a live, earning iPhone app: score ideas, plan, start from 30 finished apps, price, publish, grow and read the numbers.",
+  "author": { "name": "Benji App Studio", "url": "https://club.benji.app" },
+  "license": "SEE LICENSE.md",
+  "keywords": ["ios", "app-store", "swiftui", "subscriptions", "paywall", "aso", "growth"]
+}
