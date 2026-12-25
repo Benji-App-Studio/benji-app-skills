@@ -79,35 +79,35 @@ The same labels are in `data/templates.json` as `audience`, `tags` and `ready`. 
 | Folder | For | Tags | Ready |
 |---|---|---|---|
 | `affirmations` | People who want a short positive message each day to feel calm and confident. | affirmations, mindset, wellness, daily, widget | no |
-| `baby-tracker` | New parents who log the feeds, sleep and diapers of a baby. | baby, parents, health, tracker, log | no |
+| `baby-tracker` | New parents who log the feeds, sleep and diapers of a baby. | baby, parents, health, tracker, log | yes |
 | `brain-training` | Adults who want short daily games that exercise memory, attention and speed. | games, brain, memory, daily, streaks | no |
 | `breathwork` | People who use guided breathing to relax, focus or sleep. | breathing, wellness, relaxation, timer, health | no |
 | `calorie-counter` | People who count calories and macros to lose weight or keep it stable. | calories, nutrition, diet, health, tracker | no |
 | `coloring-book` | Adults and children who relax when they color pictures on a phone. | coloring, art, relaxation, creative, kids | no |
 | `daily-planner` | Busy people who plan each day on a timeline. | planner, productivity, schedule, tasks, calendar | no |
-| `dog-training` | Dog owners, most of them with a new puppy, who train the dog at home. | dogs, pets, puppy, training, lessons | no |
+| `dog-training` | Dog owners, most of them with a new puppy, who train the dog at home. | dogs, pets, puppy, training, lessons | yes |
 | `expense-tracker` | People who want to know how much money they can spend each day. | budget, money, finance, expenses, tracker | no |
 | `face-yoga` | People who do face exercises and keep a photo diary of their skin. | face, skincare, beauty, exercise, wellness | no |
 | `fasting-timer` | People who do intermittent fasting and time each fast. | fasting, diet, weight, health, timer | no |
-| `flashcards` | Students and language learners who memorise facts with cards. | flashcards, students, study, learning, languages, memory | no |
-| `focus-timer` | Students and desk workers who work in timed focus sessions. | focus, timer, productivity, students, work | no |
+| `flashcards` | Students and language learners who memorise facts with cards. | flashcards, students, study, learning, languages, memory | yes |
+| `focus-timer` | Students and desk workers who work in timed focus sessions. | focus, timer, productivity, students, work | yes |
 | `gratitude` | People who write down each day what they are thankful for. | gratitude, journal, mindfulness, wellness, daily | no |
 | `habit-tracker` | People who build daily habits and want to see their streaks. | habits, tracker, productivity, streaks, daily | no |
-| `home-workout` | Busy people who exercise at home with no equipment. | workout, fitness, exercise, home, health | no |
+| `home-workout` | Busy people who exercise at home with no equipment. | workout, fitness, exercise, home, health | yes |
 | `kegel` | Men who train the pelvic floor with short daily sessions. | kegel, men, health, exercise, timer | no |
 | `migraine-diary` | People with migraines or headaches who record each attack and look for triggers. | migraine, headache, health, diary, tracker | no |
-| `mood-journal` | People who record their mood each day and write short notes about it. | mood, journal, diary, wellness, mindfulness | no |
+| `mood-journal` | People who record their mood each day and write short notes about it. | mood, journal, diary, wellness, mindfulness | yes |
 | `period-tracker` | Women who track their cycle and want to know when the next period starts. | period, cycle, women, health, tracker | no |
-| `quit-habit` | People who want to stop smoking, vaping or drinking and count the days without it. | quit, smoking, sobriety, addiction, health, streaks | no |
+| `quit-habit` | People who want to stop smoking, vaping or drinking and count the days without it. | quit, smoking, sobriety, addiction, health, streaks | yes |
 | `reading-log` | Readers who log their books, pages and reading time. | reading, books, log, tracker, hobby | no |
-| `retro-camera` | People who like photos that look like old film. | camera, photo, filters, retro, creative | no |
+| `retro-camera` | People who like photos that look like old film. | camera, photo, filters, retro, creative | yes |
 | `sketchbook` | People who draw and sketch on a phone. | drawing, sketch, art, creative, notebook | no |
 | `sleep-sounds` | People who fall asleep to rain, noise or other calm sounds. | sleep, sounds, relaxation, audio, wellness | no |
 | `step-counter` | People who count their daily steps and walk to stay fit. | steps, walking, pedometer, fitness, health | no |
 | `stretching` | People who want to be more flexible or less stiff with short daily routines. | stretching, mobility, flexibility, fitness, health | no |
 | `tuner` | Guitar, bass, ukulele and violin players, most of them beginners. | music, tuner, guitar, instruments, lessons | no |
 | `water-reminder` | People who want to drink enough water each day. | water, hydration, reminders, health, tracker | no |
-| `workout-log` | People who lift weights and log their sets, reps and personal records. | workout, gym, strength, fitness, log | no |
+| `workout-log` | People who lift weights and log their sets, reps and personal records. | workout, gym, strength, fitness, log | yes |
 
 **Ready:** `yes` means the team made a fresh copy with `start_app.py`, built it, started it on an iPhone simulator and went through onboarding, the paywall and each main screen. `no` means the app type-checks, but that run was not done yet. The app can still be used: build it and go through each screen before more work.
 

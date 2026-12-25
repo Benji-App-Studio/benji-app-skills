@@ -54,7 +54,7 @@
    "tracker",
    "log"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Nestling.xcodeproj",
   "scheme": "Nestling",
   "paywall": "soft (a 7-day trial runs inside the app, then it turns read-only)",
@@ -334,7 +334,7 @@
    "training",
    "lessons"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Goodpup.xcodeproj",
   "scheme": "Goodpup",
   "paywall": "soft",
@@ -522,7 +522,7 @@
    "languages",
    "memory"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Recallo.xcodeproj",
   "scheme": "Recallo",
   "paywall": "soft",
@@ -564,7 +564,7 @@
    "students",
    "work"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Deepflow.xcodeproj",
   "scheme": "Deepflow",
   "paywall": "soft",
@@ -681,7 +681,7 @@
    "home",
    "health"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Rally.xcodeproj",
   "scheme": "Rally",
   "paywall": "soft",
@@ -804,7 +804,7 @@
    "wellness",
    "mindfulness"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Daymood.xcodeproj",
   "scheme": "Daymood",
   "paywall": "soft",
@@ -878,7 +878,7 @@
    "health",
    "streaks"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Clearstreak.xcodeproj",
   "scheme": "Clearstreak",
   "paywall": "soft",
@@ -968,7 +968,7 @@
    "retro",
    "creative"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Grainbox.xcodeproj",
   "scheme": "Grainbox",
   "paywall": "soft",
@@ -1269,7 +1269,7 @@
    "fitness",
    "log"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Setlog.xcodeproj",
   "scheme": "Setlog",
   "paywall": "soft",
