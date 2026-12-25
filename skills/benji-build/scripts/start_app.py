@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Copies a starter app into a new folder and makes it the user's own.
 
-  start_app.py list
+  start_app.py list                                   every app: folder, name, ready or not, niche, [tags]
   start_app.py readme habit-tracker                   what that app has: screens, plans, free limits
   start_app.py habit-tracker ~/Apps/tiny-wins --name "Tiny Wins" --bundle com.you.tinywins
                [--accent "#1F6F5F"] [--accent-dark "#7FB8A6"] [--team ABCDE12345] [--email you@you.com]
@@ -158,7 +158,8 @@ def point_agents_at_plan(folder):
 def main():
     if sys.argv[1:] == ["list"]:
         for a in APPS.values():
-            print(f"{a['folder']:16} {a['name']:12} {a['niche']}")
+            print(f"{a['folder']:16} {a['name']:12} {'ready' if a.get('ready') else '-':6} {a['niche']}  [{', '.join(a.get('tags', []))}]")
+        print("\nready: the team built this app, ran it on an iPhone simulator and went through each screen. In brackets: words to match an idea with.")
         return
     if sys.argv[1:2] == ["readme"]:
         return readme(sys.argv[2:])

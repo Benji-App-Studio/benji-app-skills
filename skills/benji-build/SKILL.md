@@ -22,7 +22,7 @@ Fix what it calls MISSING, one thing at a time. The user does anything that need
 30 finished native apps, one per niche, each with onboarding, a paywall, settings and a built-in practice purchase. [The catalogue](references/templates.md) says what each does.
 
 ```bash
-python3 scripts/start_app.py list
+python3 scripts/start_app.py list                      # every app, with `ready` on those the team ran on a simulator
 python3 scripts/start_app.py readme habit-tracker      # its screens, plans and free limits
 python3 scripts/start_app.py habit-tracker ~/Apps/tiny-wins \
   --name "Tiny Wins" --bundle com.yourname.tinywins \
