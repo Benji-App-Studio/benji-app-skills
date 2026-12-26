@@ -1146,7 +1146,7 @@
    "fitness",
    "health"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Lithe.xcodeproj",
   "scheme": "Lithe",
   "paywall": "soft",

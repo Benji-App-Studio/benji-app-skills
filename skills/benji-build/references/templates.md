@@ -104,7 +104,7 @@ The same labels are in `data/templates.json` as `audience`, `tags` and `ready`. 
 | `sketchbook` | People who draw and sketch on a phone. | drawing, sketch, art, creative, notebook | no |
 | `sleep-sounds` | People who fall asleep to rain, noise or other calm sounds. | sleep, sounds, relaxation, audio, wellness | no |
 | `step-counter` | People who count their daily steps and walk to stay fit. | steps, walking, pedometer, fitness, health | no |
-| `stretching` | People who want to be more flexible or less stiff with short daily routines. | stretching, mobility, flexibility, fitness, health | no |
+| `stretching` | People who want to be more flexible or less stiff with short daily routines. | stretching, mobility, flexibility, fitness, health | yes |
 | `tuner` | Guitar, bass, ukulele and violin players, most of them beginners. | music, tuner, guitar, instruments, lessons | no |
 | `water-reminder` | People who want to drink enough water each day. | water, hydration, reminders, health, tracker | no |
 | `workout-log` | People who lift weights and log their sets, reps and personal records. | workout, gym, strength, fitness, log | yes |
