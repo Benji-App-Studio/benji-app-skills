@@ -705,7 +705,8 @@
   ],
   "permissions": [
    "HealthShare",
-   "HealthUpdate"
+   "HealthUpdate",
+   "PhotoLibraryAdd"
   ]
  },
  {
@@ -795,7 +796,7 @@
   "folder": "mood-journal",
   "name": "Daymood",
   "niche": "Mood journal",
-  "what": "Drag a face along an arc and the page takes the mood's wash; a year in pixels",
+  "what": "Five clay faces, a small plant that grows with the days you show up, a daily routine, twelve tests, a sea that breathes with you, and a year in pixels",
   "audience": "People who record their mood each day and write short notes about it.",
   "tags": [
    "mood",
@@ -821,7 +822,9 @@
   "iconHashes": [
    "9c0fe27cbd1e743c847080eda494d3a5a85e5f2c3d12dcf79f00b87ebbc8e2c9"
   ],
-  "permissions": []
+  "permissions": [
+   "PhotoLibraryAdd"
+  ]
  },
  {
   "folder": "period-tracker",

@@ -21,10 +21,10 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 | `focus-timer` | Deepflow | Focus timer | soft | `$rc_monthly`, `$rc_annual`, `$rc_lifetime` | none |
 | `gratitude` | Thankly | Gratitude journal | soft | `$rc_annual` (trial 7), `$rc_monthly` | Microphone |
 | `habit-tracker` | Daily Dots | Habit tracker | soft | `$rc_annual` (trial 7), `$rc_weekly` | none |
-| `home-workout` | Rally | Seven-minute workouts | soft | `$rc_annual` (trial 7), `$rc_weekly` | HealthShare, HealthUpdate |
+| `home-workout` | Rally | Seven-minute workouts | soft | `$rc_annual` (trial 7), `$rc_weekly` | HealthShare, HealthUpdate, PhotoLibraryAdd |
 | `kegel` | Holdfast | Kegel / pelvic floor trainer for men | soft | `$rc_monthly`, `$rc_six_month`, `yearly_offer` | none |
 | `migraine-diary` | Hushday | Migraine and headache diary | soft | `$rc_monthly`, `$rc_annual`, `annual_trial` (trial 7) | none |
-| `mood-journal` | Daymood | Mood journal | soft | `$rc_weekly` (trial 7) | none |
+| `mood-journal` | Daymood | Mood journal | soft | `$rc_weekly` (trial 7) | PhotoLibraryAdd |
 | `period-tracker` | Petalday | Period tracker | soft | `$rc_weekly`, `$rc_annual` (trial 7) | none |
 | `quit-habit` | Clearstreak | Quit smoking / vaping / drinking | soft | `$rc_three_month`, `$rc_annual` (trial 3), `$rc_lifetime` | none |
 | `reading-log` | Shelfmark | Reading log / book tracker | soft | `$rc_monthly`, `$rc_annual`, `$rc_lifetime`, `offer_annual` | PhotoLibraryAdd |
@@ -59,7 +59,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Rally** (`home-workout`): Bodyweight circuits with a drawn partner (Juno or Remy) who demonstrates and calls out every move; a plan from a 14-step onboarding, streak hearts, optional Apple Health saving, all offline
 - **Holdfast** (`kegel`): A dark forge with bronze-statue art; a 15-step quiz with before/after; daily plan timeline; a full-screen player whose ember pulse closes for every squeeze, with haptics; bundled articles and FAQ; soft paywall (no trial) plus a 60%-off countdown offer
 - **Hushday** (`migraine-diary`): A dusk-teal diary with a flat-illustrated character; a quick-step attack log with a pain face and a tappable drawn head; records calendar coloured by pain; Swift Charts reports; a doctor PDF made on the phone; local medication follow-ups; soft paywall with a 7-day trial
-- **Daymood** (`mood-journal`): Drag a face along an arc and the page takes the mood's wash; a year in pixels
+- **Daymood** (`mood-journal`): Five clay faces, a small plant that grows with the days you show up, a daily routine, twelve tests, a sea that breathes with you, and a year in pixels
 - **Petalday** (`period-tracker`): A one-button countdown hero with Posy beside it; a calendar of logged, predicted, fertile and ovulation days; a + tab that opens any day's log
 - **Clearstreak** (`quit-habit`): A counter that rolls every second, money kept, a breathing circle for cravings
 - **Shelfmark** (`reading-log`): Warm paper and a hedgehog mascot; books added by hand with a cover photo, a full-screen session timer with a wrap-up, goals, streak, Swift Charts stats, leaves that buy colour looks; soft paywall plus a one-time offer
