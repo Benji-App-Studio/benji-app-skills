@@ -871,7 +871,7 @@
   "folder": "quit-habit",
   "name": "Clearstreak",
   "niche": "Quit smoking / vaping / drinking",
-  "what": "A counter that rolls every second, money kept, a breathing circle for cravings",
+  "what": "A living sky that clears with every smoke-free day, a running counter, money kept, guided breathing for cravings",
   "audience": "People who want to stop smoking, vaping or drinking and count the days without it.",
   "tags": [
    "quit",
@@ -908,7 +908,9 @@
   "iconHashes": [
    "ba744a744406ca344b40dc55abfe8771a4b7543a9f07874bc9f9a22cdd2b61d8"
   ],
-  "permissions": []
+  "permissions": [
+   "PhotoLibraryAdd"
+  ]
  },
  {
   "folder": "reading-log",

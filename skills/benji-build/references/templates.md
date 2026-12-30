@@ -26,7 +26,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 | `migraine-diary` | Hushday | Migraine and headache diary | soft | `$rc_monthly`, `$rc_annual`, `annual_trial` (trial 7) | none |
 | `mood-journal` | Daymood | Mood journal | soft | `$rc_weekly` (trial 7) | PhotoLibraryAdd |
 | `period-tracker` | Petalday | Period tracker | soft | `$rc_weekly`, `$rc_annual` (trial 7) | none |
-| `quit-habit` | Clearstreak | Quit smoking / vaping / drinking | soft | `$rc_three_month`, `$rc_annual` (trial 3), `$rc_lifetime` | none |
+| `quit-habit` | Clearstreak | Quit smoking / vaping / drinking | soft | `$rc_three_month`, `$rc_annual` (trial 3), `$rc_lifetime` | PhotoLibraryAdd |
 | `reading-log` | Shelfmark | Reading log / book tracker | soft | `$rc_monthly`, `$rc_annual`, `$rc_lifetime`, `offer_annual` | PhotoLibraryAdd |
 | `retro-camera` | Grainbox | Retro film camera and photo lab | soft | `$rc_weekly` (trial 3), `$rc_annual` | Camera, PhotoLibraryAdd |
 | `sketchbook` | Quire | Sketchbook | soft | `$rc_weekly` (trial 7), `weekly_direct`, `$rc_annual` (trial 7), `annual_direct` | PhotoLibraryAdd |
@@ -61,7 +61,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Hushday** (`migraine-diary`): A dusk-teal diary with a flat-illustrated character; a quick-step attack log with a pain face and a tappable drawn head; records calendar coloured by pain; Swift Charts reports; a doctor PDF made on the phone; local medication follow-ups; soft paywall with a 7-day trial
 - **Daymood** (`mood-journal`): Five clay faces, a small plant that grows with the days you show up, a daily routine, twelve tests, a sea that breathes with you, and a year in pixels
 - **Petalday** (`period-tracker`): A one-button countdown hero with Posy beside it; a calendar of logged, predicted, fertile and ovulation days; a + tab that opens any day's log
-- **Clearstreak** (`quit-habit`): A counter that rolls every second, money kept, a breathing circle for cravings
+- **Clearstreak** (`quit-habit`): A living sky that clears with every smoke-free day, a running counter, money kept, guided breathing for cravings
 - **Shelfmark** (`reading-log`): Warm paper and a hedgehog mascot; books added by hand with a cover photo, a full-screen session timer with a wrap-up, goals, streak, Swift Charts stats, leaves that buy colour looks; soft paywall plus a one-time offer
 - **Grainbox** (`retro-camera`): Four drawn cameras develop each shot with a hand-tuned film; 12 films, light leaks and print borders from a Core Image colour-cube engine; collages and mixes; prints stay on the phone
 - **Quire** (`sketchbook`): A shelf of journals with painted covers; a PencilKit page with eight tools, palettes, photos under the ink and edge-swipe page turns; daily prompts, workbooks, image and PDF export, all on the phone
