@@ -52,7 +52,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Tallyo** (`expense-tracker`): A serif "left today" number over a month runway; a ledger-page onboarding; a built-in keypad
 - **Supple** (`face-yoga`): Mira, a gouache coach, breathes with every rep; pick areas on a face; progress photos stay on the phone
 - **Lean Hours** (`fasting-timer`): Night-sky, dark-first; hold to start a fast; the ring turns gold at the goal
-- **Recallo** (`flashcards`): Your own cards and nine starter decks we wrote, scheduled with on-device SM-2 spaced repetition: study with Not quite / Got it, type-the-answer, speech, streaks, CSV import and export, fully offline
+- **Recallo** (`flashcards`): Decks as printed boxes on shelves: your own cards with pictures and fifteen starter decks we wrote, scheduled with on-device SM-2 spaced repetition. Swipe or tap Not quite / Got it, type the answer, listen, see what comes back this week, CSV in and out, fully offline
 - **Deepflow** (`focus-timer`): Turn a kitchen-timer dial to set the minutes; it unwinds while you work
 - **Thankly** (`gratitude`): A pastel-paper journal with daily prompts, photos and streaks; affirmation decks and your own folders with a player and on-device voice recording; Daily Zen quotes and notes; vision boards of your own photos with a slow reel; date-unlocked challenges; local reminders; 9-step onboarding and a soft paywall with a trial timeline
 - **Daily Dots** (`habit-tracker`): Press and hold a habit tile to fill its ring; a year grid per habit

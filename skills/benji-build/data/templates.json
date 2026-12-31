@@ -512,7 +512,7 @@
   "folder": "flashcards",
   "name": "Recallo",
   "niche": "Flashcards",
-  "what": "Your own cards and nine starter decks we wrote, scheduled with on-device SM-2 spaced repetition: study with Not quite / Got it, type-the-answer, speech, streaks, CSV import and export, fully offline",
+  "what": "Decks as printed boxes on shelves: your own cards with pictures and fifteen starter decks we wrote, scheduled with on-device SM-2 spaced repetition. Swipe or tap Not quite / Got it, type the answer, listen, see what comes back this week, CSV in and out, fully offline",
   "audience": "Students and language learners who memorise facts with cards.",
   "tags": [
    "flashcards",
@@ -534,7 +534,7 @@
    },
    {
     "package": "$rc_annual",
-    "title": "Annual",
+    "title": "Yearly",
     "samplePrice": 29.99,
     "trialDays": 3
    },
