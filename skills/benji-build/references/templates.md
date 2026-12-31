@@ -70,7 +70,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Lithe** (`stretching`): A drawn coach (Noa) hosts a 15-step chat that sets your level and program; a class library with filters, day-by-day programs and a 30-day splits challenge; a full-screen player where Noa breathes in each pose with a hold timer, spoken cues and haptics; progress photos and milestones on the phone; optional Apple Health saving; soft paywall with a free trial and trial timeline
 - **Tonic** (`tuner`): A dark neon stage with painted instruments; a 4-slide onboarding with an instrument grid and mic prompt; a live needle tuner with on-device pitch detection, 7 instruments and 26 tunings, and in-tune haptics; six guitar courses that listen as you play; metronome, an 84-chord library and a chord memory game; soft paywall with a 3-day trial timeline
 - **Sipwell** (`water-reminder`): A glass with a living water surface that rises as you pour; cups one tap from any tab
-- **Setlog** (`workout-log`): A dense set table with scrub-able steppers, a draining rest timer, PR badges
+- **Setlog** (`workout-log`): A gym plan built from your answers, a fast set table with a rest dock, and a rank for every lift
 
 ## Who each one is for
 
