@@ -13,7 +13,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 | `calorie-counter` | BiteCount | Calorie counter | soft | `$rc_annual`, `family_annual`, `$rc_monthly`, `offer_annual` | none |
 | `coloring-book` | Inkbloom | Coloring book | soft | `$rc_weekly` (trial 7), `$rc_annual` (paid intro offer, 30 days) | PhotoLibraryAdd |
 | `daily-planner` | Dayline | Daily planner | soft | `$rc_monthly`, `$rc_annual` (trial 3), `$rc_lifetime` | none |
-| `dog-training` | Goodpup | Dog training | soft | `$rc_weekly` (trial 3), `$rc_three_month`, `$rc_six_month`, `$rc_annual` | LocationWhenInUse, PhotoLibrary |
+| `dog-training` | Goodpup | Dog training | soft | `$rc_weekly` (trial 3), `$rc_three_month`, `$rc_six_month`, `$rc_annual` | LocationWhenInUse |
 | `expense-tracker` | Tallyo | Budget and expense tracker | soft | `$rc_lifetime` | none |
 | `face-yoga` | Supple | Face yoga and skin diary | soft | `$rc_weekly` (trial 3), `$rc_three_month` (trial 3) | Camera |
 | `fasting-timer` | Lean Hours | Intermittent fasting timer | soft | `$rc_annual`, `$rc_three_month`, `$rc_monthly`, `offer_annual` | none |
@@ -48,7 +48,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **BiteCount** (`calorie-counter`): A nutrition-label look; a calories-left ring with macro rings that move on every log
 - **Inkbloom** (`coloring-book`): Tap an area and the paint stops at the lines; eight brushes painted in Core Graphics; 32 checked pages, photo import, everything saved on the phone
 - **Dayline** (`daily-planner`): A colourful day timeline with named free time, a "now" countdown, a quarter-hour time wheel, and an Inbox you swipe onto days
-- **Goodpup** (`dog-training`): A dog quiz that builds a daily path of lessons, a real clicker, a command trainer with a timer, walks on a map, a care calendar and calming sounds, with Biscuit the puppy in 33 poses, fully offline
+- **Goodpup** (`dog-training`): Biscuit the puppy walks you through a quiz, then along a sand trail of short lessons and commands; a real clicker, a trainer that fills his bowl with treats, walks on a map, a stamped training passport, a care calendar and calming sounds, fully offline
 - **Tallyo** (`expense-tracker`): A serif "left today" number over a month runway; a ledger-page onboarding; a built-in keypad
 - **Supple** (`face-yoga`): Mira, a gouache coach, breathes with every rep; pick areas on a face; progress photos stay on the phone
 - **Lean Hours** (`fasting-timer`): Night-sky, dark-first; hold to start a fast; the ring turns gold at the goal
@@ -67,7 +67,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Quire** (`sketchbook`): A shelf of journals with painted covers; a PencilKit page with eight tools, palettes, photos under the ink and edge-swipe page turns; daily prompts, workbooks, image and PDF export, all on the phone
 - **Nightmix** (`sleep-sounds`): Mix eight real sounds; a slow mesh of coloured light takes the colours of the mix
 - **Stridely** (`step-counter`): A step ring that fills toward your goal, charts by day, week, month or year, GPS workouts, hexagon award badges and personal challenges, all from the phone's own pedometer or Apple Health, fully offline
-- **Lithe** (`stretching`): A drawn coach (Noa) hosts a 15-step chat that sets your level and program; a class library with filters, day-by-day programs and a 30-day splits challenge; a full-screen player where Noa breathes in each pose with a hold timer, spoken cues and haptics; progress photos and milestones on the phone; optional Apple Health saving; soft paywall with a free trial and trial timeline
+- **Lithe** (`stretching`): A drawn coach (Noa) in one room whose light follows the hour; eight questions, a first stretch and a plan that rolls out as a mat; classes where she moves in each pose, guides you with a calm recorded voice and gives you time to get there; every class weaves a stripe into your own mat; day-by-day programs and a 30-day splits challenge; progress photos and milestones on the phone; optional Apple Health saving; soft paywall with a free trial and its real dates
 - **Tonic** (`tuner`): A dark neon stage with painted instruments; a 4-slide onboarding with an instrument grid and mic prompt; a live needle tuner with on-device pitch detection, 7 instruments and 26 tunings, and in-tune haptics; six guitar courses that listen as you play; metronome, an 84-chord library and a chord memory game; soft paywall with a 3-day trial timeline
 - **Sipwell** (`water-reminder`): A glass with a living water surface that rises as you pour; cups one tap from any tab
 - **Setlog** (`workout-log`): A gym plan built from your answers, a fast set table with a rest dock, and a rank for every lift

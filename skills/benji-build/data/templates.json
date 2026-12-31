@@ -325,7 +325,7 @@
   "folder": "dog-training",
   "name": "Goodpup",
   "niche": "Dog training",
-  "what": "A dog quiz that builds a daily path of lessons, a real clicker, a command trainer with a timer, walks on a map, a care calendar and calming sounds, with Biscuit the puppy in 33 poses, fully offline",
+  "what": "Biscuit the puppy walks you through a quiz, then along a sand trail of short lessons and commands; a real clicker, a trainer that fills his bowl with treats, walks on a map, a stamped training passport, a care calendar and calming sounds, fully offline",
   "audience": "Dog owners, most of them with a new puppy, who train the dog at home.",
   "tags": [
    "dogs",
@@ -367,8 +367,7 @@
    "64f4e790934d4469d3d5c224cd26e601f3502c09ecb69e8f6750dca205c619b5"
   ],
   "permissions": [
-   "LocationWhenInUse",
-   "PhotoLibrary"
+   "LocationWhenInUse"
   ]
  },
  {
@@ -1142,7 +1141,7 @@
   "folder": "stretching",
   "name": "Lithe",
   "niche": "Stretching and mobility",
-  "what": "A drawn coach (Noa) hosts a 15-step chat that sets your level and program; a class library with filters, day-by-day programs and a 30-day splits challenge; a full-screen player where Noa breathes in each pose with a hold timer, spoken cues and haptics; progress photos and milestones on the phone; optional Apple Health saving; soft paywall with a free trial and trial timeline",
+  "what": "A drawn coach (Noa) in one room whose light follows the hour; eight questions, a first stretch and a plan that rolls out as a mat; classes where she moves in each pose, guides you with a calm recorded voice and gives you time to get there; every class weaves a stripe into your own mat; day-by-day programs and a 30-day splits challenge; progress photos and milestones on the phone; optional Apple Health saving; soft paywall with a free trial and its real dates",
   "audience": "People who want to be more flexible or less stiff with short daily routines.",
   "tags": [
    "stretching",
