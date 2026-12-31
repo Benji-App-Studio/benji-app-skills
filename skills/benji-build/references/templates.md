@@ -63,7 +63,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Petalday** (`period-tracker`): A one-button countdown hero with Posy beside it; a calendar of logged, predicted, fertile and ovulation days; a + tab that opens any day's log
 - **Clearstreak** (`quit-habit`): A living sky that clears with every smoke-free day, a running counter, money kept, guided breathing for cravings
 - **Shelfmark** (`reading-log`): Warm paper and a hedgehog mascot; books added by hand with a cover photo, a full-screen session timer with a wrap-up, goals, streak, Swift Charts stats, leaves that buy colour looks; soft paywall plus a one-time offer
-- **Grainbox** (`retro-camera`): Four drawn cameras develop each shot with a hand-tuned film; 12 films, light leaks and print borders from a Core Image colour-cube engine; collages and mixes; prints stay on the phone
+- **Grainbox** (`retro-camera`): Four drawn cameras: the shutter closes, the print comes out and develops with a hand-tuned film; 12 films, light leaks and print borders from a Core Image colour-cube engine; collages and mixes; prints stay on the phone
 - **Quire** (`sketchbook`): A shelf of journals with painted covers; a PencilKit page with eight tools, palettes, photos under the ink and edge-swipe page turns; daily prompts, workbooks, image and PDF export, all on the phone
 - **Nightmix** (`sleep-sounds`): Mix eight real sounds; a slow mesh of coloured light takes the colours of the mix
 - **Stridely** (`step-counter`): A step ring that fills toward your goal, charts by day, week, month or year, GPS workouts, hexagon award badges and personal challenges, all from the phone's own pedometer or Apple Health, fully offline
