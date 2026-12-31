@@ -42,7 +42,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 ## What each one does
 
 - **Marigold** (`affirmations`): A full-screen feed of themed cards; topics weighted by a 24-step quiz; themes, alternate icons, reminders and a widget, all offline
-- **Nestling** (`baby-tracker`): Feeds with a per-side timer that survives relaunch, sleep, diapers and twenty log kinds, plus an optional postpartum profile, History grid, Trends and local reminders
+- **Nestling** (`baby-tracker`): A nest that is the baby's day: every feed, sleep and diaper is woven in at its hour; one-tap sleep, a nursing timer, reminders, Trends, and a page for the parent, fully offline
 - **Brightwit** (`brain-training`): Six one-minute games (memory, speed, attention, maths, words, logic) with Pip the fox, daily workouts and streaks, self-checks, skill radar and achievements, all offline
 - **Ebbly** (`breathwork`): Goal-based breaths with an animated orb, cues and haptics; a breath-hold lung test, streaks and a hard trial paywall, all offline
 - **BiteCount** (`calorie-counter`): A nutrition-label look; a calories-left ring with macro rings that move on every log
