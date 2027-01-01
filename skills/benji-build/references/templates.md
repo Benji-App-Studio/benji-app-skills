@@ -10,7 +10,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 | `baby-tracker` | Nestling | Baby tracker | soft (a 7-day trial runs inside the app, then it turns read-only) | `$rc_weekly`, `$rc_annual` (trial 7) | none |
 | `brain-training` | Brightwit | Brain-training mini-games | soft | `$rc_weekly` (trial 3), `$rc_annual` | none |
 | `breathwork` | Ebbly | Breathing exercises | hard | `$rc_annual` (trial 7), `$rc_monthly` | HealthShare, HealthUpdate |
-| `calorie-counter` | BiteCount | Calorie counter | soft | `$rc_annual`, `family_annual`, `$rc_monthly`, `offer_annual` | none |
+| `calorie-counter` | BiteCount | Calorie counter | soft | `$rc_annual`, `$rc_monthly`, `family_annual`, `offer_annual` | none |
 | `coloring-book` | Inkbloom | Coloring book | soft | `$rc_weekly` (trial 7), `$rc_annual` (paid intro offer, 30 days) | PhotoLibraryAdd |
 | `daily-planner` | Dayline | Daily planner | soft | `$rc_monthly`, `$rc_annual` (trial 3), `$rc_lifetime` | none |
 | `dog-training` | Goodpup | Dog training | soft | `$rc_weekly` (trial 3), `$rc_three_month`, `$rc_six_month`, `$rc_annual` | LocationWhenInUse |
@@ -45,7 +45,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Nestling** (`baby-tracker`): A nest that is the baby's day: every feed, sleep and diaper is woven in at its hour; one-tap sleep, a nursing timer, reminders, Trends, and a page for the parent, fully offline
 - **Brightwit** (`brain-training`): Six one-minute games (memory, speed, attention, maths, words, logic) with Pip the fox, daily workouts and streaks, self-checks, skill radar and achievements, all offline
 - **Ebbly** (`breathwork`): Goal-based breaths with an animated orb, cues and haptics; a breath-hold lung test, streaks and a hard trial paywall, all offline
-- **BiteCount** (`calorie-counter`): A nutrition-label look; a calories-left ring with macro rings that move on every log
+- **BiteCount** (`calorie-counter`): Your day is a donut: every food takes a bite, and a small strawberry walks along the rim
 - **Inkbloom** (`coloring-book`): Tap an area and the paint stops at the lines; eight brushes painted in Core Graphics; 32 checked pages, photo import, everything saved on the phone
 - **Dayline** (`daily-planner`): A colourful day timeline with named free time, a "now" countdown, a quarter-hour time wheel, and an Inbox you swipe onto days
 - **Goodpup** (`dog-training`): Biscuit the puppy walks you through a quiz, then along a sand trail of short lessons and commands; a real clicker, a trainer that fills his bowl with treats, walks on a map, a stamped training passport, a care calendar and calming sounds, fully offline
@@ -55,7 +55,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Recallo** (`flashcards`): Decks as printed boxes on shelves: your own cards with pictures and fifteen starter decks we wrote, scheduled with on-device SM-2 spaced repetition. Swipe or tap Not quite / Got it, type the answer, listen, see what comes back this week, CSV in and out, fully offline
 - **Deepflow** (`focus-timer`): Turn a kitchen-timer dial to set the minutes; it unwinds while you work
 - **Thankly** (`gratitude`): A pastel-paper journal with daily prompts, photos and streaks; affirmation decks and your own folders with a player and on-device voice recording; Daily Zen quotes and notes; vision boards of your own photos with a slow reel; date-unlocked challenges; local reminders; 9-step onboarding and a soft paywall with a trial timeline
-- **Daily Dots** (`habit-tracker`): Press and hold a habit tile to fill its ring; a year grid per habit
+- **Daily Dots** (`habit-tracker`): Every habit is a print made of ink dots: a done day rolls one day of ink on the paper, twenty days make a print for your wall, and a missed day takes nothing away; Dot, a drop of ink, does the printing
 - **Rally** (`home-workout`): Bodyweight circuits with a drawn partner (Juno or Remy) who demonstrates and calls out every move; a plan from a 14-step onboarding, streak hearts, optional Apple Health saving, all offline
 - **Holdfast** (`kegel`): A dark forge with bronze-statue art; a 15-step quiz with before/after; daily plan timeline; a full-screen player whose ember pulse closes for every squeeze, with haptics; bundled articles and FAQ; soft paywall (no trial) plus a 60%-off countdown offer
 - **Hushday** (`migraine-diary`): A dusk-teal diary with a flat-illustrated character; a quick-step attack log with a pain face and a tappable drawn head; records calendar coloured by pain; Swift Charts reports; a doctor PDF made on the phone; local medication follow-ups; soft paywall with a 7-day trial
@@ -82,7 +82,7 @@ The same labels are in `data/templates.json` as `audience`, `tags` and `ready`. 
 | `baby-tracker` | New parents who log the feeds, sleep and diapers of a baby. | baby, parents, health, tracker, log | yes |
 | `brain-training` | Adults who want short daily games that exercise memory, attention and speed. | games, brain, memory, daily, streaks | no |
 | `breathwork` | People who use guided breathing to relax, focus or sleep. | breathing, wellness, relaxation, timer, health | no |
-| `calorie-counter` | People who count calories and macros to lose weight or keep it stable. | calories, nutrition, diet, health, tracker | no |
+| `calorie-counter` | People who count calories and macros to lose weight or keep it stable. | calories, nutrition, diet, health, tracker | yes |
 | `coloring-book` | Adults and children who relax when they color pictures on a phone. | coloring, art, relaxation, creative, kids | no |
 | `daily-planner` | Busy people who plan each day on a timeline. | planner, productivity, schedule, tasks, calendar | no |
 | `dog-training` | Dog owners, most of them with a new puppy, who train the dog at home. | dogs, pets, puppy, training, lessons | yes |
@@ -92,7 +92,7 @@ The same labels are in `data/templates.json` as `audience`, `tags` and `ready`. 
 | `flashcards` | Students and language learners who memorise facts with cards. | flashcards, students, study, learning, languages, memory | yes |
 | `focus-timer` | Students and desk workers who work in timed focus sessions. | focus, timer, productivity, students, work | yes |
 | `gratitude` | People who write down each day what they are thankful for. | gratitude, journal, mindfulness, wellness, daily | no |
-| `habit-tracker` | People who build daily habits and want to see their streaks. | habits, tracker, productivity, streaks, daily | no |
+| `habit-tracker` | People who build daily habits and want to see their days add up. | habits, tracker, productivity, streaks, daily | yes |
 | `home-workout` | Busy people who exercise at home with no equipment. | workout, fitness, exercise, home, health | yes |
 | `kegel` | Men who train the pelvic floor with short daily sessions. | kegel, men, health, exercise, timer | no |
 | `migraine-diary` | People with migraines or headaches who record each attack and look for triggers. | migraine, headache, health, diary, tracker | no |

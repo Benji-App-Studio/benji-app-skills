@@ -195,7 +195,7 @@
   "folder": "calorie-counter",
   "name": "BiteCount",
   "niche": "Calorie counter",
-  "what": "A nutrition-label look; a calories-left ring with macro rings that move on every log",
+  "what": "Your day is a donut: every food takes a bite, and a small strawberry walks along the rim",
   "audience": "People who count calories and macros to lose weight or keep it stable.",
   "tags": [
    "calories",
@@ -204,29 +204,29 @@
    "health",
    "tracker"
   ],
-  "ready": false,
+  "ready": true,
   "project": "BiteCount.xcodeproj",
   "scheme": "BiteCount",
   "paywall": "soft",
   "plans": [
    {
     "package": "$rc_annual",
-    "title": "Yearly plan",
+    "title": "Yearly",
     "samplePrice": 83.99
    },
    {
-    "package": "family_annual",
-    "title": "Family plan",
-    "samplePrice": 119.99
-   },
-   {
     "package": "$rc_monthly",
-    "title": "1 month",
+    "title": "Monthly",
     "samplePrice": 14.99
    },
    {
+    "package": "family_annual",
+    "title": "Family, yearly",
+    "samplePrice": 119.99
+   },
+   {
     "package": "offer_annual",
-    "title": "Yearly plan",
+    "title": "Yearly, welcome price",
     "samplePrice": 20.99
    }
   ],
@@ -634,8 +634,8 @@
   "folder": "habit-tracker",
   "name": "Daily Dots",
   "niche": "Habit tracker",
-  "what": "Press and hold a habit tile to fill its ring; a year grid per habit",
-  "audience": "People who build daily habits and want to see their streaks.",
+  "what": "Every habit is a print made of ink dots: a done day rolls one day of ink on the paper, twenty days make a print for your wall, and a missed day takes nothing away; Dot, a drop of ink, does the printing",
+  "audience": "People who build daily habits and want to see their days add up.",
   "tags": [
    "habits",
    "tracker",
@@ -643,7 +643,7 @@
    "streaks",
    "daily"
   ],
-  "ready": false,
+  "ready": true,
   "project": "DailyDots.xcodeproj",
   "scheme": "DailyDots",
   "paywall": "soft",
@@ -663,7 +663,8 @@
   "health": false,
   "sampleClaims": [],
   "iconHashes": [
-   "a52231eeabe718464eb3a454bb3bfbc38d308730e38ec2bdde22727d1d8b25e1"
+   "784287538f8a9d283c214cb43d307ff528f7cf6e2341158ec30cfa6a83b333f1",
+   "9c4b86656b783a5e4de315d40de03ba17d222f817fb99bcb1c5f43b4ad6d07dc"
   ],
   "permissions": []
  },

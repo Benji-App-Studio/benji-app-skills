@@ -141,8 +141,9 @@ def readme(argv):
 
 
 def own_readme(folder, app, name):
+    guide = "- Your accounts, step by step (App Store Connect, Superwall, Supabase, Mixpanel): `SETUP.md`\n" if (folder / "SETUP.md").is_file() else ""
     (folder / "README.md").write_text(f"# {name}\n\nAn iPhone app. Open the `.xcodeproj` in Xcode 26 or newer and press Run.\n\n- Name, ids, links and colour: `Config/App.xcconfig`\n"
-                   "- RevenueCat public key: `Config/Secrets.xcconfig` (copy `Secrets.example.xcconfig`)\n- Type-check: `scripts/check.sh`\n- How the app is built: `AGENTS.md`\n- The plan: `benji/PLAN.md`\n", encoding="utf-8")
+                   "- RevenueCat public key: `Config/Secrets.xcconfig` (copy `Secrets.example.xcconfig`)\n- Type-check: `scripts/check.sh`\n- How the app is built: `AGENTS.md`\n- The plan: `benji/PLAN.md`\n" + guide, encoding="utf-8")
     (folder / "benji").mkdir(exist_ok=True)
     (folder / "benji/starter-app.json").write_text(json.dumps({"app": app["folder"]}) + "\n", encoding="utf-8")
 
