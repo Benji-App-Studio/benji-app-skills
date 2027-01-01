@@ -374,8 +374,8 @@
   "folder": "expense-tracker",
   "name": "Tallyo",
   "niche": "Budget and expense tracker",
-  "what": "A serif \"left today\" number over a month runway; a ledger-page onboarding; a built-in keypad",
-  "audience": "People who want to know how much money they can spend each day.",
+  "what": "Every budget is a paper envelope: its banknotes show what is left, spending takes one out, and a new month fills them all again",
+  "audience": "People who plan a budget and want to see what is left of it.",
   "tags": [
    "budget",
    "money",
@@ -383,7 +383,7 @@
    "expenses",
    "tracker"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Tallyo.xcodeproj",
   "scheme": "Tallyo",
   "paywall": "soft",
@@ -395,15 +395,10 @@
    }
   ],
   "health": false,
-  "sampleClaims": [
-   "Adding a purchase takes seconds and the monthly picture is clear at a glance.",
-   "Finally sticking to a budget",
-   "Seeing the loan shrink every month is so motivating.",
-   "The pretty pages make me actually open it every day. My grocery spend is down a third.",
-   "Watching my vacation fund fill up tick by tick keeps me going."
-  ],
+  "sampleClaims": [],
   "iconHashes": [
-   "e491d51dde0f55cb38e1fd707c1f38efec88add02b2779a086c55f0c0067a0ec"
+   "487571f9627407d390f9f143721e0fc62c240f973f9b38bea75e563325e146ae",
+   "87f648c7987a9374f9f95b36c5c0afa7b6dfecdff70fb74b2a93ba513feba26b"
   ],
   "permissions": []
  },
@@ -1223,7 +1218,7 @@
   "folder": "water-reminder",
   "name": "Sipwell",
   "niche": "Water reminder",
-  "what": "A glass with a living water surface that rises as you pour; cups one tap from any tab",
+  "what": "Your phone is the glass: every drink is poured in, the water on the screen rises, and a friend floats on it",
   "audience": "People who want to drink enough water each day.",
   "tags": [
    "water",
@@ -1232,7 +1227,7 @@
    "health",
    "tracker"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Sipwell.xcodeproj",
   "scheme": "Sipwell",
   "paywall": "soft",
@@ -1247,11 +1242,6 @@
     "title": "Yearly",
     "samplePrice": 9.99,
     "trialDays": 7
-   },
-   {
-    "package": "annual_no_trial",
-    "title": "Yearly",
-    "samplePrice": 9.99
    }
   ],
   "health": false,

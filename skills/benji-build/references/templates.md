@@ -34,7 +34,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 | `step-counter` | Stridely | Step counter | hard | `$rc_annual` (trial 7), `$rc_monthly` | HealthShare, LocationWhenInUse, Motion |
 | `stretching` | Lithe | Stretching and mobility | soft | `$rc_annual` (trial 7), `$rc_monthly` | Camera, HealthShare, HealthUpdate, PhotoLibrary |
 | `tuner` | Tonic | Guitar, bass, ukulele and violin tuner with lessons and chord tools | soft | `$rc_weekly` (trial 3), `$rc_annual` | Microphone |
-| `water-reminder` | Sipwell | Water reminder | soft | `$rc_lifetime`, `$rc_annual` (trial 7), `annual_no_trial` | none |
+| `water-reminder` | Sipwell | Water reminder | soft | `$rc_lifetime`, `$rc_annual` (trial 7) | none |
 | `workout-log` | Setlog | Workout log | soft | `$rc_weekly`, `$rc_annual` (trial 7) | none |
 
 **Paywall:** `soft` has a close button and a free version behind it; `hard` has neither. **Packages** are the exact RevenueCat package ids in the default offering (entitlement `pro`); every one of them needs a product, or that plan won't show. Prices in the code are samples for the practice purchase only: real prices come from App Store Connect. An app that reads Apple Health also needs the HealthKit capability on its App ID; Xcode's automatic signing adds it. Notifications are asked for inside the app and need no entry here.
@@ -49,7 +49,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Inkbloom** (`coloring-book`): Tap an area and the paint stops at the lines; eight brushes painted in Core Graphics; 32 checked pages, photo import, everything saved on the phone
 - **Dayline** (`daily-planner`): A colourful day timeline with named free time, a "now" countdown, a quarter-hour time wheel, and an Inbox you swipe onto days
 - **Goodpup** (`dog-training`): Biscuit the puppy walks you through a quiz, then along a sand trail of short lessons and commands; a real clicker, a trainer that fills his bowl with treats, walks on a map, a stamped training passport, a care calendar and calming sounds, fully offline
-- **Tallyo** (`expense-tracker`): A serif "left today" number over a month runway; a ledger-page onboarding; a built-in keypad
+- **Tallyo** (`expense-tracker`): Every budget is a paper envelope: its banknotes show what is left, spending takes one out, and a new month fills them all again
 - **Supple** (`face-yoga`): Mira, a gouache coach, breathes with every rep; pick areas on a face; progress photos stay on the phone
 - **Lean Hours** (`fasting-timer`): Night-sky, dark-first; hold to start a fast; the ring turns gold at the goal
 - **Recallo** (`flashcards`): Decks as printed boxes on shelves: your own cards with pictures and fifteen starter decks we wrote, scheduled with on-device SM-2 spaced repetition. Swipe or tap Not quite / Got it, type the answer, listen, see what comes back this week, CSV in and out, fully offline
@@ -69,7 +69,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Stridely** (`step-counter`): A step ring that fills toward your goal, charts by day, week, month or year, GPS workouts, hexagon award badges and personal challenges, all from the phone's own pedometer or Apple Health, fully offline
 - **Lithe** (`stretching`): A drawn coach (Noa) in one room whose light follows the hour; eight questions, a first stretch and a plan that rolls out as a mat; classes where she moves in each pose, guides you with a calm recorded voice and gives you time to get there; every class weaves a stripe into your own mat; day-by-day programs and a 30-day splits challenge; progress photos and milestones on the phone; optional Apple Health saving; soft paywall with a free trial and its real dates
 - **Tonic** (`tuner`): A dark neon stage with painted instruments; a 4-slide onboarding with an instrument grid and mic prompt; a live needle tuner with on-device pitch detection, 7 instruments and 26 tunings, and in-tune haptics; six guitar courses that listen as you play; metronome, an 84-chord library and a chord memory game; soft paywall with a 3-day trial timeline
-- **Sipwell** (`water-reminder`): A glass with a living water surface that rises as you pour; cups one tap from any tab
+- **Sipwell** (`water-reminder`): Your phone is the glass: every drink is poured in, the water on the screen rises, and a friend floats on it
 - **Setlog** (`workout-log`): A gym plan built from your answers, a fast set table with a rest dock, and a rank for every lift
 
 ## Who each one is for
@@ -86,7 +86,7 @@ The same labels are in `data/templates.json` as `audience`, `tags` and `ready`. 
 | `coloring-book` | Adults and children who relax when they color pictures on a phone. | coloring, art, relaxation, creative, kids | no |
 | `daily-planner` | Busy people who plan each day on a timeline. | planner, productivity, schedule, tasks, calendar | no |
 | `dog-training` | Dog owners, most of them with a new puppy, who train the dog at home. | dogs, pets, puppy, training, lessons | yes |
-| `expense-tracker` | People who want to know how much money they can spend each day. | budget, money, finance, expenses, tracker | no |
+| `expense-tracker` | People who plan a budget and want to see what is left of it. | budget, money, finance, expenses, tracker | yes |
 | `face-yoga` | People who do face exercises and keep a photo diary of their skin. | face, skincare, beauty, exercise, wellness | no |
 | `fasting-timer` | People who do intermittent fasting and time each fast. | fasting, diet, weight, health, timer | no |
 | `flashcards` | Students and language learners who memorise facts with cards. | flashcards, students, study, learning, languages, memory | yes |
@@ -106,14 +106,14 @@ The same labels are in `data/templates.json` as `audience`, `tags` and `ready`. 
 | `step-counter` | People who count their daily steps and walk to stay fit. | steps, walking, pedometer, fitness, health | no |
 | `stretching` | People who want to be more flexible or less stiff with short daily routines. | stretching, mobility, flexibility, fitness, health | yes |
 | `tuner` | Guitar, bass, ukulele and violin players, most of them beginners. | music, tuner, guitar, instruments, lessons | no |
-| `water-reminder` | People who want to drink enough water each day. | water, hydration, reminders, health, tracker | no |
+| `water-reminder` | People who want to drink enough water each day. | water, hydration, reminders, health, tracker | yes |
 | `workout-log` | People who lift weights and log their sets, reps and personal records. | workout, gym, strength, fitness, log | yes |
 
 **Ready:** `yes` means the team made a fresh copy with `start_app.py`, built it, started it on an iPhone simulator and went through onboarding, the paywall and each main screen. `no` means the app type-checks, but that run was not done yet. The app can still be used: build it and go through each screen before more work.
 
 ## Picking one
 
-- Sample reviews or figures to replace before shipping: `coloring-book`, `expense-tracker`, `face-yoga`, `fasting-timer`, `period-tracker`, `sleep-sounds`.
+- Sample reviews or figures to replace before shipping: `coloring-book`, `face-yoga`, `fasting-timer`, `period-tracker`, `sleep-sounds`.
 - Pick by the niche of the scored idea, not by looks: colours, type, copy and art are all replaceable.
 - When two apps fit equally, take the one that is ready.
 - No template for the idea? Take the one whose *daily action* is closest (log a number, run a timer, play a routine, write an entry) or start from `base`.
