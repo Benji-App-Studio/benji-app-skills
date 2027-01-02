@@ -25,7 +25,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 | `kegel` | Holdfast | Kegel / pelvic floor trainer for men | soft | `$rc_monthly`, `$rc_six_month`, `yearly_offer` | none |
 | `migraine-diary` | Hushday | Migraine and headache diary | soft | `$rc_monthly`, `$rc_annual`, `annual_trial` (trial 7) | none |
 | `mood-journal` | Daymood | Mood journal | soft | `$rc_weekly` (trial 7) | PhotoLibraryAdd |
-| `period-tracker` | Petalday | Period tracker | soft | `$rc_weekly`, `$rc_annual` (trial 7) | none |
+| `period-tracker` | Petalday | Period tracker | soft | `$rc_annual` (trial 7), `$rc_weekly` | none |
 | `quit-habit` | Clearstreak | Quit smoking / vaping / drinking | soft | `$rc_three_month`, `$rc_annual` (trial 3), `$rc_lifetime` | PhotoLibraryAdd |
 | `reading-log` | Shelfmark | Reading log / book tracker | soft | `$rc_monthly`, `$rc_annual`, `$rc_lifetime`, `offer_annual` | PhotoLibraryAdd |
 | `retro-camera` | Grainbox | Retro film camera and photo lab | soft | `$rc_weekly` (trial 3), `$rc_annual` | Camera, PhotoLibraryAdd |
@@ -44,7 +44,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Marigold** (`affirmations`): A full-screen feed of themed cards; topics weighted by a 24-step quiz; themes, alternate icons, reminders and a widget, all offline
 - **Nestling** (`baby-tracker`): A nest that is the baby's day: every feed, sleep and diaper is woven in at its hour; one-tap sleep, a nursing timer, reminders, Trends, and a page for the parent, fully offline
 - **Brightwit** (`brain-training`): Six one-minute games (memory, speed, attention, maths, words, logic) with Pip the fox, daily workouts and streaks, self-checks, skill radar and achievements, all offline
-- **Ebbly** (`breathwork`): Goal-based breaths with an animated orb, cues and haptics; a breath-hold lung test, streaks and a hard trial paywall, all offline
+- **Ebbly** (`breathwork`): You breathe with a small concertina: it opens, holds and closes with your breath and sounds while it moves; 12 patterns and 4 sets drawn as folded strips, six printed papers; each session punches a hole in a card book that plays your week as a tune; a hard paywall with a free trial, all offline
 - **BiteCount** (`calorie-counter`): Your day is a donut: every food takes a bite, and a small strawberry walks along the rim
 - **Inkbloom** (`coloring-book`): Tap an area and the paint stops at the lines; eight brushes painted in Core Graphics; 32 checked pages, photo import, everything saved on the phone
 - **Dayline** (`daily-planner`): Your day is a washing line: each thing hangs on it as a cloth, birds sit where you are free, and done things are folded onto a shelf; type a thing in one go, turn a wheel when you run late, and a basket for what has no time yet
@@ -60,7 +60,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Holdfast** (`kegel`): A dark forge with bronze-statue art; a 15-step quiz with before/after; daily plan timeline; a full-screen player whose ember pulse closes for every squeeze, with haptics; bundled articles and FAQ; soft paywall (no trial) plus a 60%-off countdown offer
 - **Hushday** (`migraine-diary`): A dusk-teal diary with a flat-illustrated character; a quick-step attack log with a pain face and a tappable drawn head; records calendar coloured by pain; Swift Charts reports; a doctor PDF made on the phone; local medication follow-ups; soft paywall with a 7-day trial
 - **Daymood** (`mood-journal`): Five clay faces, a small plant that grows with the days you show up, a daily routine, twelve tests, a sea that breathes with you, and a year in pixels
-- **Petalday** (`period-tracker`): A one-button countdown hero with Posy beside it; a calendar of logged, predicted, fertile and ovulation days; a + tab that opens any day's log
+- **Petalday** (`period-tracker`): Every cycle is one flower and every day a petal: a new period lets the old petals fall, and the flower is pressed into your herbarium; Posy shows ten poses
 - **Clearstreak** (`quit-habit`): A living sky that clears with every smoke-free day, a running counter, money kept, guided breathing for cravings
 - **Shelfmark** (`reading-log`): Warm paper and a hedgehog mascot; books added by hand with a cover photo, a full-screen session timer with a wrap-up, goals, streak, Swift Charts stats, leaves that buy colour looks; soft paywall plus a one-time offer
 - **Grainbox** (`retro-camera`): Four drawn cameras: the shutter closes, the print comes out and develops with a hand-tuned film; 12 films, light leaks and print borders from a Core Image colour-cube engine; collages and mixes; prints stay on the phone
@@ -81,7 +81,7 @@ The same labels are in `data/templates.json` as `audience`, `tags` and `ready`. 
 | `affirmations` | People who want a short positive message each day to feel calm and confident. | affirmations, mindset, wellness, daily, widget | no |
 | `baby-tracker` | New parents who log the feeds, sleep and diapers of a baby. | baby, parents, health, tracker, log | yes |
 | `brain-training` | Adults who want short daily games that exercise memory, attention and speed. | games, brain, memory, daily, streaks | no |
-| `breathwork` | People who use guided breathing to relax, focus or sleep. | breathing, wellness, relaxation, timer, health | no |
+| `breathwork` | People who use guided breathing to relax, focus or sleep. | breathing, wellness, relaxation, timer, health | yes |
 | `calorie-counter` | People who count calories and macros to lose weight or keep it stable. | calories, nutrition, diet, health, tracker | yes |
 | `coloring-book` | Adults and children who relax when they color pictures on a phone. | coloring, art, relaxation, creative, kids | no |
 | `daily-planner` | Busy people who plan each day on a timeline. | planner, productivity, schedule, tasks, calendar | yes |
@@ -97,7 +97,7 @@ The same labels are in `data/templates.json` as `audience`, `tags` and `ready`. 
 | `kegel` | Men who train the pelvic floor with short daily sessions. | kegel, men, health, exercise, timer | no |
 | `migraine-diary` | People with migraines or headaches who record each attack and look for triggers. | migraine, headache, health, diary, tracker | no |
 | `mood-journal` | People who record their mood each day and write short notes about it. | mood, journal, diary, wellness, mindfulness | yes |
-| `period-tracker` | Women who track their cycle and want to know when the next period starts. | period, cycle, women, health, tracker | no |
+| `period-tracker` | Women who track their cycle and want to know when the next period starts. | period, cycle, women, health, tracker | yes |
 | `quit-habit` | People who want to stop smoking, vaping or drinking and count the days without it. | quit, smoking, sobriety, addiction, health, streaks | yes |
 | `reading-log` | Readers who log their books, pages and reading time. | reading, books, log, tracker, hobby | no |
 | `retro-camera` | People who like photos that look like old film. | camera, photo, filters, retro, creative | yes |
@@ -113,7 +113,7 @@ The same labels are in `data/templates.json` as `audience`, `tags` and `ready`. 
 
 ## Picking one
 
-- Sample reviews or figures to replace before shipping: `coloring-book`, `face-yoga`, `period-tracker`, `sleep-sounds`.
+- Sample reviews or figures to replace before shipping: `coloring-book`, `face-yoga`, `sleep-sounds`.
 - Pick by the niche of the scored idea, not by looks: colours, type, copy and art are all replaceable.
 - When two apps fit equally, take the one that is ready.
 - No template for the idea? Take the one whose *daily action* is closest (log a number, run a timer, play a routine, write an entry) or start from `base`.

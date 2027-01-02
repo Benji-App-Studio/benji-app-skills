@@ -155,7 +155,7 @@
   "folder": "breathwork",
   "name": "Ebbly",
   "niche": "Breathing exercises",
-  "what": "Goal-based breaths with an animated orb, cues and haptics; a breath-hold lung test, streaks and a hard trial paywall, all offline",
+  "what": "You breathe with a small concertina: it opens, holds and closes with your breath and sounds while it moves; 12 patterns and 4 sets drawn as folded strips, six printed papers; each session punches a hole in a card book that plays your week as a tune; a hard paywall with a free trial, all offline",
   "audience": "People who use guided breathing to relax, focus or sleep.",
   "tags": [
    "breathing",
@@ -164,7 +164,7 @@
    "timer",
    "health"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Ebbly.xcodeproj",
   "scheme": "Ebbly",
   "paywall": "hard",
@@ -184,7 +184,9 @@
   "health": true,
   "sampleClaims": [],
   "iconHashes": [
-   "fa350258bc1d6ac79b50229625bb6983042c1860f4bab013b01cfa4a86dfba58"
+   "0975c6f9988fb143ba06351325a0ac297ee34b942acc52ce964d0419b4929825",
+   "68f139734e0be653712194aa78f2bdea93c6e576c4f2878e956da83a4334ecd7",
+   "d33366c112110235e8dd20af00ee1f89941e35dbfb635c295fa9b72cb345486b"
   ],
   "permissions": [
    "HealthShare",
@@ -820,7 +822,7 @@
   "folder": "period-tracker",
   "name": "Petalday",
   "niche": "Period tracker",
-  "what": "A one-button countdown hero with Posy beside it; a calendar of logged, predicted, fertile and ovulation days; a + tab that opens any day's log",
+  "what": "Every cycle is one flower and every day a petal: a new period lets the old petals fall, and the flower is pressed into your herbarium; Posy shows ten poses",
   "audience": "Women who track their cycle and want to know when the next period starts.",
   "tags": [
    "period",
@@ -829,29 +831,25 @@
    "health",
    "tracker"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Petalday.xcodeproj",
   "scheme": "Petalday",
   "paywall": "soft",
   "plans": [
    {
-    "package": "$rc_weekly",
-    "title": "Weekly",
-    "samplePrice": 2.99
-   },
-   {
     "package": "$rc_annual",
     "title": "Yearly",
     "samplePrice": 39.99,
     "trialDays": 7
+   },
+   {
+    "package": "$rc_weekly",
+    "title": "Weekly",
+    "samplePrice": 2.99
    }
   ],
   "health": false,
-  "sampleClaims": [
-   "Finally a period app that feels calm. The predictions have been spot on for three months.",
-   "I love that everything stays on my phone. Posy makes logging feel less like a chore.",
-   "The cramp routine and the reminders before my period have honestly changed my week."
-  ],
+  "sampleClaims": [],
   "iconHashes": [
    "913cfd9d401e42037fd2f59b12f13f27284ca6086b9aebff9466a1aed68d115b"
   ],
