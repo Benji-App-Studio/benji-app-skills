@@ -12,7 +12,7 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 | `breathwork` | Ebbly | Breathing exercises | hard | `$rc_annual` (trial 7), `$rc_monthly` | HealthShare, HealthUpdate |
 | `calorie-counter` | BiteCount | Calorie counter | soft | `$rc_annual`, `$rc_monthly`, `family_annual`, `offer_annual` | none |
 | `coloring-book` | Inkbloom | Coloring book | soft | `$rc_weekly` (trial 7), `$rc_annual` (paid intro offer, 30 days) | PhotoLibraryAdd |
-| `daily-planner` | Dayline | Daily planner | soft | `$rc_monthly`, `$rc_annual` (trial 3), `$rc_lifetime` | none |
+| `daily-planner` | Dayline | Daily planner | soft | `$rc_annual` (trial 3), `$rc_monthly`, `$rc_lifetime` | none |
 | `dog-training` | Goodpup | Dog training | soft | `$rc_weekly` (trial 3), `$rc_three_month`, `$rc_six_month`, `$rc_annual` | LocationWhenInUse |
 | `expense-tracker` | Tallyo | Budget and expense tracker | soft | `$rc_lifetime` | none |
 | `face-yoga` | Supple | Face yoga and skin diary | soft | `$rc_weekly` (trial 3), `$rc_three_month` (trial 3) | Camera |
@@ -47,11 +47,11 @@ Copy one into the user's own folder with `scripts/start_app.py` (never edit the 
 - **Ebbly** (`breathwork`): Goal-based breaths with an animated orb, cues and haptics; a breath-hold lung test, streaks and a hard trial paywall, all offline
 - **BiteCount** (`calorie-counter`): Your day is a donut: every food takes a bite, and a small strawberry walks along the rim
 - **Inkbloom** (`coloring-book`): Tap an area and the paint stops at the lines; eight brushes painted in Core Graphics; 32 checked pages, photo import, everything saved on the phone
-- **Dayline** (`daily-planner`): A colourful day timeline with named free time, a "now" countdown, a quarter-hour time wheel, and an Inbox you swipe onto days
+- **Dayline** (`daily-planner`): Your day is a washing line: each thing hangs on it as a cloth, birds sit where you are free, and done things are folded onto a shelf; type a thing in one go, turn a wheel when you run late, and a basket for what has no time yet
 - **Goodpup** (`dog-training`): Biscuit the puppy walks you through a quiz, then along a sand trail of short lessons and commands; a real clicker, a trainer that fills his bowl with treats, walks on a map, a stamped training passport, a care calendar and calming sounds, fully offline
 - **Tallyo** (`expense-tracker`): Every budget is a paper envelope: its banknotes show what is left, spending takes one out, and a new month fills them all again
 - **Supple** (`face-yoga`): Mira, a gouache coach, breathes with every rep; pick areas on a face; progress photos stay on the phone
-- **Lean Hours** (`fasting-timer`): Night-sky, dark-first; hold to start a fast; the ring turns gold at the goal
+- **Lean Hours** (`fasting-timer`): Every fast is a candle as tall as its hours: hold to light it, the room goes dark, and when it is out the kitchen opens; Pip the otter sits at the table with you
 - **Recallo** (`flashcards`): Decks as printed boxes on shelves: your own cards with pictures and fifteen starter decks we wrote, scheduled with on-device SM-2 spaced repetition. Swipe or tap Not quite / Got it, type the answer, listen, see what comes back this week, CSV in and out, fully offline
 - **Deepflow** (`focus-timer`): Turn a kitchen-timer dial to set the minutes; it unwinds while you work
 - **Thankly** (`gratitude`): A pastel-paper journal with daily prompts, photos and streaks; affirmation decks and your own folders with a player and on-device voice recording; Daily Zen quotes and notes; vision boards of your own photos with a slow reel; date-unlocked challenges; local reminders; 9-step onboarding and a soft paywall with a trial timeline
@@ -84,11 +84,11 @@ The same labels are in `data/templates.json` as `audience`, `tags` and `ready`. 
 | `breathwork` | People who use guided breathing to relax, focus or sleep. | breathing, wellness, relaxation, timer, health | no |
 | `calorie-counter` | People who count calories and macros to lose weight or keep it stable. | calories, nutrition, diet, health, tracker | yes |
 | `coloring-book` | Adults and children who relax when they color pictures on a phone. | coloring, art, relaxation, creative, kids | no |
-| `daily-planner` | Busy people who plan each day on a timeline. | planner, productivity, schedule, tasks, calendar | no |
+| `daily-planner` | Busy people who plan each day on a timeline. | planner, productivity, schedule, tasks, calendar | yes |
 | `dog-training` | Dog owners, most of them with a new puppy, who train the dog at home. | dogs, pets, puppy, training, lessons | yes |
 | `expense-tracker` | People who plan a budget and want to see what is left of it. | budget, money, finance, expenses, tracker | yes |
 | `face-yoga` | People who do face exercises and keep a photo diary of their skin. | face, skincare, beauty, exercise, wellness | no |
-| `fasting-timer` | People who do intermittent fasting and time each fast. | fasting, diet, weight, health, timer | no |
+| `fasting-timer` | People who do intermittent fasting and time each fast. | fasting, diet, weight, health, timer | yes |
 | `flashcards` | Students and language learners who memorise facts with cards. | flashcards, students, study, learning, languages, memory | yes |
 | `focus-timer` | Students and desk workers who work in timed focus sessions. | focus, timer, productivity, students, work | yes |
 | `gratitude` | People who write down each day what they are thankful for. | gratitude, journal, mindfulness, wellness, daily | no |
@@ -113,7 +113,7 @@ The same labels are in `data/templates.json` as `audience`, `tags` and `ready`. 
 
 ## Picking one
 
-- Sample reviews or figures to replace before shipping: `coloring-book`, `face-yoga`, `fasting-timer`, `period-tracker`, `sleep-sounds`.
+- Sample reviews or figures to replace before shipping: `coloring-book`, `face-yoga`, `period-tracker`, `sleep-sounds`.
 - Pick by the niche of the scored idea, not by looks: colours, type, copy and art are all replaceable.
 - When two apps fit equally, take the one that is ready.
 - No template for the idea? Take the one whose *daily action* is closest (log a number, run a timer, play a routine, write an entry) or start from `base`.

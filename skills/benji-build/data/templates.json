@@ -283,7 +283,7 @@
   "folder": "daily-planner",
   "name": "Dayline",
   "niche": "Daily planner",
-  "what": "A colourful day timeline with named free time, a \"now\" countdown, a quarter-hour time wheel, and an Inbox you swipe onto days",
+  "what": "Your day is a washing line: each thing hangs on it as a cloth, birds sit where you are free, and done things are folded onto a shelf; type a thing in one go, turn a wheel when you run late, and a basket for what has no time yet",
   "audience": "Busy people who plan each day on a timeline.",
   "tags": [
    "planner",
@@ -292,21 +292,21 @@
    "tasks",
    "calendar"
   ],
-  "ready": false,
+  "ready": true,
   "project": "Dayline.xcodeproj",
   "scheme": "Dayline",
   "paywall": "soft",
   "plans": [
    {
-    "package": "$rc_monthly",
-    "title": "Monthly",
-    "samplePrice": 4.99
-   },
-   {
     "package": "$rc_annual",
     "title": "Yearly",
     "samplePrice": 14.99,
     "trialDays": 3
+   },
+   {
+    "package": "$rc_monthly",
+    "title": "Monthly",
+    "samplePrice": 4.99
    },
    {
     "package": "$rc_lifetime",
@@ -317,7 +317,9 @@
   "health": false,
   "sampleClaims": [],
   "iconHashes": [
-   "151215d1d48d0426422934696cd067046e0867074d0d08f7b2c4e82eda5bcf28"
+   "17f504da8885efb24f5a3937ce089a5dc7ef580e9c9e2587fee96b000adefee9",
+   "543d96bad4b0294c3d4af5519017c0fb0e727bf3015c07c205d5c8cd41c9cea4",
+   "873a60ec75f99de3401e470344da35911d78ddc1ecf39baebfe5caf2eb23e6ae"
   ],
   "permissions": []
  },
@@ -453,7 +455,7 @@
   "folder": "fasting-timer",
   "name": "Lean Hours",
   "niche": "Intermittent fasting timer",
-  "what": "Night-sky, dark-first; hold to start a fast; the ring turns gold at the goal",
+  "what": "Every fast is a candle as tall as its hours: hold to light it, the room goes dark, and when it is out the kitchen opens; Pip the otter sits at the table with you",
   "audience": "People who do intermittent fasting and time each fast.",
   "tags": [
    "fasting",
@@ -462,7 +464,7 @@
    "health",
    "timer"
   ],
-  "ready": false,
+  "ready": true,
   "project": "LeanHours.xcodeproj",
   "scheme": "LeanHours",
   "paywall": "soft",
@@ -484,19 +486,12 @@
    },
    {
     "package": "offer_annual",
-    "title": "12 months",
+    "title": "12 months with code",
     "samplePrice": 39.99
    }
   ],
   "health": false,
-  "sampleClaims": [
-   "People who follow a written plan tend to stay with it longer than those who wing it.",
-   "Simple, friendly and it actually keeps me going.",
-   "The fasting ring plus the daily plan is all I need.",
-   "The timer and the daily plan made it feel easy. I just follow the ring.",
-   "Two months in and I finally have a routine I like.",
-   "say a daily plan makes it easier to stay on track."
-  ],
+  "sampleClaims": [],
   "iconHashes": [
    "35562320bf2e967a84a7db2fa3b1fed341615b59690cd4b19da5dff3a5bfe83e"
   ],
